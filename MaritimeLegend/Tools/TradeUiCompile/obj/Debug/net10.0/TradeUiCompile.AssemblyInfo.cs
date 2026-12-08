@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TradeUiCompile")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdcbb7de202ddaa1942a0181febe7c6582dd94fb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7767d9add9514ad74dc58e35e9bb7c92a20498af")]
 [assembly: System.Reflection.AssemblyProductAttribute("TradeUiCompile")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TradeUiCompile")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,651 @@
+{
+  "ports": [
+    {
+      "id": 136,
+      "name": "波托贝洛",
+      "x": 0.2786111111111111,
+      "y": 0.44000000000000006,
+      "raw": [
+        "p0",
+        "p1",
+        "p7",
+        "p13",
+        "p14",
+        "p19",
+        "p20",
+        "p32",
+        "p37",
+        "p43",
+        "sea_salt"
+      ],
+      "trait": "加勒比中美贸易港",
+      "region": 0,
+      "cityKey": "GlobalPort136City",
+      "qualityBonus": 0,
+      "productionLevelBonus": 0,
+      "productionFeeFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "productionDurationFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplies": [
+        {
+          "product": "p0",
+          "hourly": 8.8,
+          "initial": 528,
+          "basePrice": 12.88,
+          "dailyDemand": 152.1
+        },
+        {
+          "product": "p1",
+          "hourly": 19.3,
+          "initial": 1158,
+          "basePrice": 17.28,
+          "dailyDemand": 356.7
+        },
+        {
+          "product": "p7",
+          "hourly": 16.1,
+          "initial": 966,
+          "basePrice": 47.51,
+          "dailyDemand": 336.2
+        },
+        {
+          "product": "p13",
+          "hourly": 8.8,
+          "initial": 528,
+          "basePrice": 20.82,
+          "dailyDemand": 204.9
+        },
+        {
+          "product": "p14",
+          "hourly": 19.3,
+          "initial": 1158,
+          "basePrice": 16.76,
+          "dailyDemand": 472.5
+        },
+        {
+          "product": "p19",
+          "hourly": 16.8,
+          "initial": 1008,
+          "basePrice": 26.48,
+          "dailyDemand": 431.4
+        },
+        {
+          "product": "p20",
+          "hourly": 16.1,
+          "initial": 966,
+          "basePrice": 22.55,
+          "dailyDemand": 432.8
+        },
+        {
+          "product": "p32",
+          "hourly": 16.8,
+          "initial": 1008,
+          "basePrice": 11.0,
+          "dailyDemand": 350.8
+        },
+        {
+          "product": "p37",
+          "hourly": 16.1,
+          "initial": 966,
+          "basePrice": 47.72,
+          "dailyDemand": 355.5
+        },
+        {
+          "product": "p43",
+          "hourly": 15.6,
+          "initial": 936,
+          "basePrice": 30.72,
+          "dailyDemand": 381.9
+        },
+        {
+          "product": "sea_salt",
+          "hourly": 19.3,
+          "initial": 1158,
+          "basePrice": 14.62,
+          "dailyDemand": 495.6
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "name": "卡塔赫纳",
+      "x": 0.2902777777777778,
+      "y": 0.43499999999999994,
+      "raw": [
+        "p0",
+        "p1",
+        "p7",
+        "p13",
+        "p14",
+        "p19",
+        "p20",
+        "p32",
+        "p37",
+        "p38",
+        "p43",
+        "sea_salt"
+      ],
+      "trait": "加勒比中美贸易港",
+      "region": 0,
+      "cityKey": "GlobalPort137City",
+      "qualityBonus": 0,
+      "productionLevelBonus": 0,
+      "productionFeeFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "productionDurationFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplies": [
+        {
+          "product": "p0",
+          "hourly": 10.2,
+          "initial": 612,
+          "basePrice": 13.08,
+          "dailyDemand": 213.0
+        },
+        {
+          "product": "p1",
+          "hourly": 15.6,
+          "initial": 936,
+          "basePrice": 17.54,
+          "dailyDemand": 344.4
+        },
+        {
+          "product": "p7",
+          "hourly": 13.2,
+          "initial": 792,
+          "basePrice": 48.2,
+          "dailyDemand": 323.1
+        },
+        {
+          "product": "p13",
+          "hourly": 10.2,
+          "initial": 612,
+          "basePrice": 21.15,
+          "dailyDemand": 274.2
+        },
+        {
+          "product": "p14",
+          "hourly": 15.6,
+          "initial": 936,
+          "basePrice": 17.02,
+          "dailyDemand": 269.6
+        },
+        {
+          "product": "p19",
+          "hourly": 19.3,
+          "initial": 1158,
+          "basePrice": 26.88,
+          "dailyDemand": 356.7
+        },
+        {
+          "product": "p20",
+          "hourly": 13.2,
+          "initial": 792,
+          "basePrice": 22.89,
+          "dailyDemand": 259.8
+        },
+        {
+          "product": "p32",
+          "hourly": 19.3,
+          "initial": 1158,
+          "basePrice": 11.17,
+          "dailyDemand": 472.5
+        },
+        {
+          "product": "p37",
+          "hourly": 13.2,
+          "initial": 792,
+          "basePrice": 48.46,
+          "dailyDemand": 339.0
+        },
+        {
+          "product": "p38",
+          "hourly": 16.1,
+          "initial": 966,
+          "basePrice": 123.0,
+          "dailyDemand": 432.8
+        },
+        {
+          "product": "p43",
+          "hourly": 18.1,
+          "initial": 1086,
+          "basePrice": 31.18,
+          "dailyDemand": 312.8
+        },
+        {
+          "product": "sea_salt",
+          "hourly": 15.6,
+          "initial": 936,
+          "basePrice": 14.83,
+          "dailyDemand": 288.3
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "name": "加拉加斯",
+      "x": 0.3138888888888889,
+      "y": 0.43375,
+      "raw": [
+        "p0",
+        "p1",
+        "p7",
+        "p13",
+        "p14",
+        "p19",
+        "p20",
+        "p32",
+        "p37",
+        "p38",
+        "p43",
+        "sea_salt"
+      ],
+      "trait": "加勒比中美贸易港",
+      "region": 0,
+      "cityKey": "GlobalPort138City",
+      "qualityBonus": 0,
+      "productionLevelBonus": 0,
+      "productionFeeFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "productionDurationFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplies": [
+        {
+          "product": "p0",
+          "hourly": 11.6,
+          "initial": 696,
+          "basePrice": 13.28,
+          "dailyDemand": 284.0
+        },
+        {
+          "product": "p1",
+          "hourly": 18.1,
+          "initial": 1086,
+          "basePrice": 17.8,
+          "dailyDemand": 464.8
+        },
+        {
+          "product": "p7",
+          "hourly": 15.1,
+          "initial": 906,
+          "basePrice": 44.05,
+          "dailyDemand": 260.9
+        },
+        {
+          "product": "p13",
+          "hourly": 11.6,
+          "initial": 696,
+          "basePrice": 21.47,
+          "dailyDemand": 228.3
+        },
+        {
+          "product": "p14",
+          "hourly": 18.1,
+          "initial": 1086,
+          "basePrice": 17.28,
+          "dailyDemand": 377.9
+        },
+        {
+          "product": "p19",
+          "hourly": 15.6,
+          "initial": 936,
+          "basePrice": 27.28,
+          "dailyDemand": 344.4
+        },
+        {
+          "product": "p20",
+          "hourly": 15.1,
+          "initial": 906,
+          "basePrice": 23.23,
+          "dailyDemand": 351.5
+        },
+        {
+          "product": "p32",
+          "hourly": 15.6,
+          "initial": 936,
+          "basePrice": 11.35,
+          "dailyDemand": 269.6
+        },
+        {
+          "product": "p37",
+          "hourly": 15.1,
+          "initial": 906,
+          "basePrice": 49.2,
+          "dailyDemand": 279.0
+        },
+        {
+          "product": "p38",
+          "hourly": 13.2,
+          "initial": 792,
+          "basePrice": 124.84,
+          "dailyDemand": 259.8
+        },
+        {
+          "product": "p43",
+          "hourly": 20.6,
+          "initial": 1236,
+          "basePrice": 31.64,
+          "dailyDemand": 430.1
+        },
+        {
+          "product": "sea_salt",
+          "hourly": 18.1,
+          "initial": 1086,
+          "basePrice": 15.05,
+          "dailyDemand": 399.6
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "name": "马拉开波",
+      "x": 0.3011111111111111,
+      "y": 0.433125,
+      "raw": [
+        "p0",
+        "p1",
+        "p7",
+        "p13",
+        "p14",
+        "p19",
+        "p20",
+        "p32",
+        "p37",
+        "p38",
+        "p43",
+        "sea_salt"
+      ],
+      "trait": "加勒比中美贸易港",
+      "region": 0,
+      "cityKey": "GlobalPort139City",
+      "qualityBonus": 0,
+      "productionLevelBonus": 0,
+      "productionFeeFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "productionDurationFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplies": [
+        {
+          "product": "p0",
+          "hourly": 9.5,
+          "initial": 570,
+          "basePrice": 13.47,
+          "dailyDemand": 164.2
+        },
+        {
+          "product": "p1",
+          "hourly": 20.6,
+          "initial": 1236,
+          "basePrice": 18.06,
+          "dailyDemand": 380.7
+        },
+        {
+          "product": "p7",
+          "hourly": 12.2,
+          "initial": 732,
+          "basePrice": 44.74,
+          "dailyDemand": 254.7
+        },
+        {
+          "product": "p13",
+          "hourly": 9.5,
+          "initial": 570,
+          "basePrice": 21.8,
+          "dailyDemand": 221.2
+        },
+        {
+          "product": "p14",
+          "hourly": 20.6,
+          "initial": 1236,
+          "basePrice": 17.54,
+          "dailyDemand": 504.3
+        },
+        {
+          "product": "p19",
+          "hourly": 18.1,
+          "initial": 1086,
+          "basePrice": 27.69,
+          "dailyDemand": 464.8
+        },
+        {
+          "product": "p20",
+          "hourly": 12.2,
+          "initial": 732,
+          "basePrice": 23.56,
+          "dailyDemand": 327.9
+        },
+        {
+          "product": "p32",
+          "hourly": 18.1,
+          "initial": 1086,
+          "basePrice": 11.52,
+          "dailyDemand": 377.9
+        },
+        {
+          "product": "p37",
+          "hourly": 12.2,
+          "initial": 732,
+          "basePrice": 49.94,
+          "dailyDemand": 269.4
+        },
+        {
+          "product": "p38",
+          "hourly": 15.1,
+          "initial": 906,
+          "basePrice": 126.69,
+          "dailyDemand": 351.5
+        },
+        {
+          "product": "p43",
+          "hourly": 16.8,
+          "initial": 1008,
+          "basePrice": 32.1,
+          "dailyDemand": 411.3
+        },
+        {
+          "product": "sea_salt",
+          "hourly": 20.6,
+          "initial": 1236,
+          "basePrice": 13.75,
+          "dailyDemand": 529.0
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "name": "玛格丽塔",
+      "x": 0.3225,
+      "y": 0.43125,
+      "raw": [
+        "p0",
+        "p1",
+        "p7",
+        "p13",
+        "p14",
+        "p19",
+        "p20",
+        "p32",
+        "p37",
+        "p38",
+        "p43",
+        "sea_salt"
+      ],
+      "trait": "加勒比中美贸易港",
+      "region": 0,
+      "cityKey": "GlobalPort140City",
+      "qualityBonus": 0,
+      "productionLevelBonus": 0,
+      "productionFeeFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "productionDurationFactors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplies": [
+        {
+          "product": "p0",
+          "hourly": 10.9,
+          "initial": 654,
+          "basePrice": 13.67,
+          "dailyDemand": 227.6
+        },
+        {
+          "product": "p1",
+          "hourly": 16.8,
+          "initial": 1008,
+          "basePrice": 16.5,
+          "dailyDemand": 370.9
+        },
+        {
+          "product": "p7",
+          "hourly": 14.2,
+          "initial": 852,
+          "basePrice": 45.43,
+          "dailyDemand": 347.6
+        },
+        {
+          "product": "p13",
+          "hourly": 10.9,
+          "initial": 654,
+          "basePrice": 22.13,
+          "dailyDemand": 293.0
+        },
+        {
+          "product": "p14",
+          "hourly": 16.8,
+          "initial": 1008,
+          "basePrice": 17.8,
+          "dailyDemand": 290.3
+        },
+        {
+          "product": "p19",
+          "hourly": 20.6,
+          "initial": 1236,
+          "basePrice": 28.09,
+          "dailyDemand": 380.7
+        },
+        {
+          "product": "p20",
+          "hourly": 14.2,
+          "initial": 852,
+          "basePrice": 21.54,
+          "dailyDemand": 279.5
+        },
+        {
+          "product": "p32",
+          "hourly": 20.6,
+          "initial": 1236,
+          "basePrice": 11.69,
+          "dailyDemand": 504.3
+        },
+        {
+          "product": "p37",
+          "hourly": 14.2,
+          "initial": 852,
+          "basePrice": 50.68,
+          "dailyDemand": 364.7
+        },
+        {
+          "product": "p38",
+          "hourly": 12.2,
+          "initial": 732,
+          "basePrice": 128.53,
+          "dailyDemand": 327.9
+        },
+        {
+          "product": "p43",
+          "hourly": 19.3,
+          "initial": 1158,
+          "basePrice": 29.34,
+          "dailyDemand": 333.5
+        },
+        {
+          "product": "sea_salt",
+          "hourly": 16.8,
+          "initial": 1008,
+          "basePrice": 13.97,
+          "dailyDemand": 310.5
+        }
+      ]
+    }
+  ]
+}

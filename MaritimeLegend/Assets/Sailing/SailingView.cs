@@ -6,10 +6,10 @@ public partial class MaritimeGame {
  LocalizationService sailingText;
  string SeaText(string key,params object[] args){if(sailingText==null)sailingText=new LocalizationService(c.localizationPlan);return sailingText.Text(CurrentLanguage,key,args);}
  internal void SailingView(){
-  if(messageTime<=0&&g.TryTakeCityDiscovery(out int discoveredCity)){Notify("发现新城市："+c.ports[discoveredCity].name);Save(true);}
-  var voyage=s.sailing;var sh=s.ships[0];var prompt=g.PromptedEncounter;bool enabled=GUI.enabled;GUI.enabled=enabled&&prompt==null&&!sailingOverviewOpen;
+  BeginCityDiscovery();
+  var voyage=s.sailing;var sh=s.ships[0];var prompt=g.PromptedEncounter;bool enabled=GUI.enabled;GUI.enabled=enabled&&prompt==null&&!sailingOverviewOpen&&!g.CityDiscoveryOpen;
   ManualSeaBackdrop();
-  if(IsWorldSea){WorldSailingView();GUI.enabled=enabled;SailingOverviewUI();return;}
+  if(IsWorldSea){WorldSailingView();GUI.enabled=enabled;SailingOverviewUI();CityDiscoveryUI();return;}
   var origin=new Vector2(voyage.manualSpawnX,voyage.manualSpawnY);float distance=Vector2.Distance(SeaPosition,origin);
   Fill(new Rect(32,28,440,94),new Color(.025f,.09f,.13f,.76f));Label(54,40,420,40,"东南亚 V2 · 手动航海",heading);Label(56,86,400,30,GameCalendar.Date(voyage.calendar.elapsedGameDays)+"  /  三船纵队",small);
   // Temporary manual V2 lighting controls; no saved time/weather changes.
@@ -33,6 +33,7 @@ public partial class MaritimeGame {
   SailingPortTooltip();
   GUI.enabled=enabled;
   SailingOverviewUI();
+  CityDiscoveryUI();
   if(prompt!=null&&!paused){Panel(new Rect(355,425,1210,300));Label(390,455,1130,110,SeaText(c.SeaEncounter(prompt.definitionId).promptKey));if(Btn(420,610,510,65,SeaText("ui.sailing.accept")))ResolveSeaPrompt(prompt,true);if(Btn(990,610,510,65,SeaText("ui.sailing.decline")))ResolveSeaPrompt(prompt,false);}
  }
  void ResolveSeaPrompt(SeaEncounterState e,bool accept){var key=g.ResolveSeaEncounter(e.instanceId,accept);Notify(SeaText(key,e.quantity>0?c.Product(e.productId).name:"",e.quantity,e.energyCost));Save(true);}

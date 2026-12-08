@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": "sea_salt",
+      "name": "海盐",
+      "industry": 0,
+      "category": "R",
+      "basePrice": 15,
+      "weight": 1,
+      "stackSize": 999,
+      "quality": 3,
+      "demandTags": [
+        "农业"
+      ],
+      "allowedCities": []
+    }
+  ]
+}

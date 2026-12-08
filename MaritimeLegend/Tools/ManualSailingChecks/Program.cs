@@ -26,4 +26,4 @@ namespace UnityEngine {
  }
 }
 namespace UnityEditor {public class MenuItem:Attribute {public MenuItem(string text){}}}
-class Program {static void Main(){MaritimeLegend.Editor.ManualSailingChecks.Run();MaritimeLegend.Editor.WorldSailingChecks.Run();}}
+class Program {static void Main(){MaritimeLegend.Editor.ManualSailingChecks.Run();MaritimeLegend.Editor.WorldSailingChecks.Run();MaritimeLegend.Editor.PlayableChecks.Run();}}

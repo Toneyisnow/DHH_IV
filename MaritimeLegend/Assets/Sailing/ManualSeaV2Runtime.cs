@@ -22,6 +22,15 @@ public sealed class ManualSeaV2Runtime : IDisposable {
  public Action<Camera,Material,ManualSeaV2Instances> DrawTerrain;
  public bool ExternalExploration;
  public ManualSeaV2Environment.SkyMode SkyMode=>environment.mode;
+ public void SetFleetTypes(int[] types){
+  string[] dirs={"E","SE","S","SW","W","NW","N","NE"};
+  for(int i=0;i<ships.Length&&i<types.Length;i++){
+   string style=types[i]==0?"lateen":"square";
+   var first=Resources.Load<Texture2D>("Sprites/ManualSailing/"+style+"/E");
+   if(ships[i].directions[0]==first)continue;
+   ships[i].directions=Array.ConvertAll(dirs,d=>Resources.Load<Texture2D>("Sprites/ManualSailing/"+style+"/"+d));
+  }
+ }
  public void SetSkyMode(ManualSeaV2Environment.SkyMode mode){environment.mode=mode;}
  public float Zoom=>orbit.distance;public float Pitch=>orbit.pitch;public float Yaw=>orbit.yaw;
  public static Vector3 World(Vector2 uv)=>new Vector3((uv.x-.5f)*960,0,(.5f-uv.y)*540);
@@ -83,7 +92,7 @@ public sealed class ManualSeaV2Runtime : IDisposable {
    if(Input.GetKeyDown(KeyCode.Alpha3))environment.mode=ManualSeaV2Environment.SkyMode.Night;
    environment.Apply();Shader.SetGlobalVector("_SeaCloudLight",-environment.sun.transform.forward);
    shipContact.SetColor("_FoamColor",environment.mode==ManualSeaV2Environment.SkyMode.Night?new Color(.28f,.43f,.59f):environment.mode==ManualSeaV2Environment.SkyMode.Sunset?new Color(.9f,.74f,.52f):new Color(.7f,.94f,.94f));
-   for(int i=0;i<ships.Length;i++){var f=i==0?null:state.sailing.manualFollowers[i-1];Vector2 uv=i==0?position:new Vector2((float)f.x,(float)f.y);double heading=i==0?state.heading:f.heading;
+   for(int i=0;i<ships.Length;i++){bool visible=i==0||i<= (state.sailing.manualFollowers?.Length??0);ships[i].gameObject.SetActive(visible);shipContacts[i].gameObject.SetActive(visible);if(!visible)continue;var f=i==0?null:state.sailing.manualFollowers[i-1];Vector2 uv=i==0?position:new Vector2((float)f.x,(float)f.y);double heading=i==0?state.heading:f.heading;
     ships[i].transform.position=World(uv);var direction=i==0?SeaInstrumentMath.WorldDirection(heading):new Vector2((float)Math.Cos(heading),(float)Math.Sin(heading));ships[i].heading=new Vector3(direction.x,0,-direction.y);
     ships[i].sailTrim=(float)SailingFormulas.SailDegrees(state.trim);ships[i].sailOpening=opening;ships[i].windFill=(float)SailingFormulas.WindFill(state.heading,state.trim,state.wind);ships[i].Refresh();
     shipContacts[i].position=ships[i].transform.position+Vector3.up*.025f;

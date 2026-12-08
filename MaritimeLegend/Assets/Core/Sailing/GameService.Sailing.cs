@@ -4,7 +4,8 @@ namespace MaritimeLegend.Domain {
     public partial class GameService {
         public ISeaPlacementPolicy SeaPlacement {get;set;}
         public SeaEncounterState PromptedEncounter=>S.sailing.encounters.FirstOrDefault(x=>x.status=="Prompting");
-        public bool DialogueOpen=>S.pendingEvents.Count>0||PromptedEncounter!=null;
+        public bool CityDiscoveryOpen {get;set;}
+        public bool DialogueOpen=>CityDiscoveryOpen||S.pendingEvents.Count>0||PromptedEncounter!=null;
         public bool NormalSailing=>S.atSea&&S.sailing.mode=="normal";
         public FleetDayState ManualFleet=>S.sailing.fleets.First(x=>x.fleetId=="player");
 

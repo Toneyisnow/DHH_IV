@@ -11,7 +11,7 @@ public static class WorkflowSimulation {
   p=order.progress;state.city=1;workflow.Advance(MaritimeLegend.Tests.TestData.Int("WorkflowSimulation","lowQuality"),false);if(order.progress<=p)throw new Exception("Away production progress");
   state.settings.productionPaused=true;p=order.progress;workflow.Advance(1,true);if(order.progress!=p)throw new Exception("Explicit production pause");state.settings.productionPaused=false;
   int gold=state.gold;workflow.Enqueue(g=>g.S.gold-=1);workflow.Advance(0,true);if(state.gold!=gold-1)throw new Exception("Command queue exactly once");
-  for(int h=0;h<MaritimeLegend.Tests.TestData.Int("WorkflowSimulation","simulationHours");h++)workflow.Advance(MaritimeLegend.Tests.TestData.Int("WorkflowSimulation","simulationDays"),false);foreach(var city in state.cities)foreach(var market in city.market)if(market.stock<0||market.stock>catalog.market.maxStock)throw new Exception("Workflow NPC bounds");
+  for(int h=0;h<MaritimeLegend.Tests.TestData.Int("WorkflowSimulation","simulationHours");h++)workflow.Advance(MaritimeLegend.Tests.TestData.Int("WorkflowSimulation","simulationDays"),false);foreach(var city in state.cities)foreach(var market in city.market)if(market.stock<0||market.stock>service.MarketCapacity(city.id,market.product))throw new Exception("Workflow NPC bounds");
   if(!order.completed)throw new Exception("Workflow production incomplete");workflow.Stop();time=state.worldHours;workflow.Advance(MaritimeLegend.Tests.TestData.Int("WorkflowSimulation","oversizedTrade"),false);if(time!=state.worldHours)throw new Exception("Stopped workflow progressed");
  }
 }

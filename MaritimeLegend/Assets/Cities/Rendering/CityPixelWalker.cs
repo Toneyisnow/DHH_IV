@@ -48,12 +48,24 @@ namespace MaritimeLegend {
   public void CopyMotionFrom(CityPixelWalker other){phase=other.phase;Pose(other.Facing,other.Frame);}
   // User-selected city player visual (2026-11-07). Never rewrite saved identity.
   public static int ResolvePlayerVisual(GameState state) {
+   if(state?.appearance!=null&&state.appearance.characterV2>=1&&state.appearance.characterV2<=8)return state.appearance.characterV2;
    if(selectedPlayer!=0)return selectedPlayer;
    foreach(var arg in System.Environment.GetCommandLineArgs()) {
     if(arg=="-cityCartoon04")return selectedPlayer=4;
     if(arg=="-cityCartoon05")return selectedPlayer=5;
    }
    return selectedPlayer=6;
+  }
+  public void ApplySavedAppearance(Appearance appearance){
+   if(appearance==null||appearance.characterV2==0)return;
+   SetAppearance(appearance.wardrobeIndex);SetEquipmentMask(appearance.equipmentMask);
+   if(baked!=null)baked.SetAppearance(appearance.wardrobeIndex,appearance.clothingColor);
+   if(layered!=null){layered.palette=appearance.clothingColor;layered.hat=appearance.headwear;layered.cape=appearance.capeStyle;layered.kit=appearance.accessoryStyle;layered.Refresh();}
+  }
+  public static CityPixelWalker CreateSelected(Transform parent,Shader shader,Appearance appearance){
+   int id=Mathf.Clamp(appearance.characterV2,1,8);
+   var actor=id==4||id==5?Create(parent,id,shader,appearance.portraitV2):CreateCartoon(parent,shader,id);
+   actor.ApplySavedAppearance(appearance);return actor;
   }
   public static CityPixelWalker Create(Transform parent,int character,Shader shader,string preset="") {
    if(character==6)return CreateCartoon(parent,shader);

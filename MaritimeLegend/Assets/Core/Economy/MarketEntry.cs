@@ -4,6 +4,7 @@ namespace MaritimeLegend.Domain {
         public string product;
         public int stock;
         public double pressure;
+        public double supplyRemainder,demandRemainder;
         public int bought,sold;
         public int[] qualityStock;
         // Legacy saves supplied every unit as quality 3. Preserve that stock on first use.

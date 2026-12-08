@@ -97,7 +97,7 @@ public partial class MaritimeGame {
  internal void ApplyTrade(GameState state){s=state;g=new GameService(c,s);Save(true);}
  internal void OpenTradePanel(){if(!TradeCanInteract)return;if(tradePanel==null)tradePanel=gameObject.AddComponent<PortTradePanel>();
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
-  if(g.SeedTradeTestCargo())Save(true);
+  // Production games must never receive the old trade-preview test cargo.
 #endif
   tradePanel.Open(this,g);}
 }

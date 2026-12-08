@@ -19,7 +19,7 @@ namespace MaritimeLegend {public partial class MaritimeGame {
   if(indianOcean!=null)indianOcean.SetActive(false);
   if(worldSeaOwner!=s){
    if(s.sailing.worldCoordinateVersion!=2||!WorldMap.Finite(s.seaX)||!WorldMap.Finite(s.seaY)||s.seaX<0||s.seaX>=WorldMap.Width||s.seaY<0||s.seaY>WorldMap.Height)throw new InvalidOperationException("Invalid or unsupported world sailing coordinates; save retained");
-   if(s.sailing.manualFollowers!=null){if(s.sailing.manualFollowers.Length!=2)throw new InvalidOperationException("Invalid world fleet");foreach(var f in s.sailing.manualFollowers)if(f==null||!WorldMap.Finite(f.x)||!WorldMap.Finite(f.y)||f.x<0||f.x>=WorldMap.Width||f.y<0||f.y>WorldMap.Height)throw new InvalidOperationException("Invalid saved world follower");}
+   if(s.sailing.manualFollowers!=null){if(s.sailing.manualFollowers.Length>2)throw new InvalidOperationException("Invalid world fleet");foreach(var f in s.sailing.manualFollowers)if(f==null||!WorldMap.Finite(f.x)||!WorldMap.Finite(f.y)||f.x<0||f.x>=WorldMap.Width||f.y<0||f.y>WorldMap.Height)throw new InvalidOperationException("Invalid saved world follower");}
    worldSeaOwner=s;seaStopped=true;seaHasTarget=false;seaTarget=SeaPosition;worldSea.SetView(s.sailing.manualYaw,s.sailing.manualZoom);
   }
   worldSea.Update(s);g.WorldStreamingBlocked=!worldSea.NavigationReady;seaCamera=SeaPosition;
@@ -57,15 +57,15 @@ namespace MaritimeLegend {public partial class MaritimeGame {
   if(Btn(960,32,170,54,"Night"))worldSea.SetSkyMode(ManualSeaV2Environment.SkyMode.Night);
   if(Btn(1680,32,208,54,"暂停 / ESC"))paused=true;
   if(Btn(1430,100,458,50,"返回出发水域 · "+v.manualSpawnPort)){seaTarget=new Vector2(v.manualSpawnX,v.manualSpawnY);seaHasTarget=true;seaStopped=false;}
-  string status=g.WorldStreamingBlocked?"海域加载中":nav.LatitudeWall!=0?(nav.LatitudeWall>0?"已到达北纬80°航行边界":"已到达南纬80°航行边界"):seaStopped?"已停船":nav.Contact?(nav.Sliding?"沿岸慢行":"海岸阻挡"):"航行中";
+  string status=g.DeepWaterBlocked?"深水区：所有随行船需坚固度1":g.WorldStreamingBlocked?"海域加载中":nav.LatitudeWall!=0?(nav.LatitudeWall>0?"已到达北纬80°航行边界":"已到达南纬80°航行边界"):seaStopped?"已停船":nav.Contact?(nav.Sliding?"沿岸慢行":"海岸阻挡"):"航行中";
   Fill(new Rect(30,958,1860,94),new Color(.025f,.09f,.13f,.88f));
-  Label(52,971,1020,34,status+" · 航速 "+v.speed.ToString("0.0000")+" · 帆 "+(throttle*100).ToString("0")+"% ×"+SailingFormulas.SailPower(throttle,s.heading,s.trim,s.wind).ToString("0.00")+" · 船体 "+sh.hull.ToString("0")+" · 粮 "+sh.food.ToString("0.0")+" · 水 "+sh.water.ToString("0.0"),small);
+  Label(52,971,1020,34,status+" · "+SeaZones.Name(s.seaX,s.seaY)+" · 航速 "+v.speed.ToString("0.0000")+" · 帆 "+(throttle*100).ToString("0")+"% ×"+SailingFormulas.SailPower(throttle,s.heading,s.trim,s.wind).ToString("0.00")+" · 船体 "+sh.hull.ToString("0")+" · 粮 "+sh.food.ToString("0.0")+" · 水 "+sh.water.ToString("0.0"),small);
   Label(52,1011,1050,32,"左键航行 · 右键水平环绕 · 滚轮缩放 · 空格停船 · W/S 收放帆 · A/D 调帆 · Tab 海域/世界地图",small);
   if(Btn(1080,976,190,56,seaStopped?"继续航行":"停船"))seaStopped=!seaStopped;
   WorldPort nearest=null;double best=WorldMap.PortRadius;foreach(var p in worldSea.Map.ports){double d=WorldMap.Distance(s.seaX,s.seaY,p.x,p.y);if(d<=best&&(s.discovered.Contains(p.id)||s.visited.Contains(p.id)||d<g.WorldCityDiscoveryRadius)){best=d;nearest=p;}}
   if(Btn(1290,976,280,56,nearest==null?"靠近港口后入港":"入港 · "+nearest.name,nearest!=null&&!g.WorldStreamingBlocked)){
    if(nearest.id==s.seaFrom){s.city=s.seaFrom;s.atSea=false;v.speed=0;g.SetSeaRegion(c.sailingDefaults.portRegions[s.city]);Change("城市");}
-   else{s.seaTo=nearest.id;Notify(g.Arrive());if(!s.atSea)Change("城市");}
+   else{s.seaTo=nearest.id;Notify(g.Arrive());if(!s.atSea){Change(s.ended?"结局":"城市");Save(true);}}
   }
   if(Btn(1590,976,270,56,"紧急返港救援")){Notify(g.Rescue(),10);Change("城市");}
   Label(40,914,1500,34,worldSea.Diagnostic+" · 东西相通 / 南北纬80°止航 · 出发港 "+v.manualSpawnPort,small);

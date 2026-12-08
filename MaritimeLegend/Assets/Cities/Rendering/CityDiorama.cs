@@ -42,7 +42,8 @@ public sealed partial class CityDiorama : MonoBehaviour {
   var actor=new GameObject("Player eight-direction sprite");actor.transform.SetParent(transform);Player=actor.transform;Player.position=grid.Snap(venice?new Vector3(-4,0,-2):new Vector3(0,0,-2));
   int character=CityPixelWalker.ResolvePlayerVisual(world.State);
   string preset=CityPixelWalker.ResolveCharacter(world.State)!=0?world.State.appearance.portraitV2:"04-C1";
-  PixelWalker=CityPixelWalker.CreateCartoon(actor.transform,definition.spriteShader,character);
+  PixelWalker=world.State.appearance.characterV2>0?CityPixelWalker.CreateSelected(actor.transform,definition.spriteShader,world.State.appearance):CityPixelWalker.CreateCartoon(actor.transform,definition.spriteShader,character);
+   PixelWalker.ApplySavedAppearance(world.State.appearance);
   walkerQuad=PixelWalker.transform;walkerQuad.rotation=View.transform.rotation;
   shadow=Blob(Player.position,.55f,.36f);var focus=new GameObject("Focus plane");focus.transform.SetParent(transform);focus.transform.position=new Vector3(0,.6f,2);lens.focus=Player;FollowCamera(.016f,true);
   for(int i=0;i<5;i++){Vector3 p=grid.Snap(new Vector3((i-2)*3,0,i%2==0?0:6));var resident=new GameObject("Harbor resident");resident.transform.SetParent(transform);resident.transform.position=p;var npc=CityPixelWalker.Create(resident.transform,i%2==0?5:4,definition.spriteShader,(i%2==0?"05-C":"04-C")+(i+1));npc.transform.rotation=View.transform.rotation;npc.Pose((i*2)%8,4);Blob(p,.4f,.28f);}

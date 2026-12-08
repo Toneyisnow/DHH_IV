@@ -7,7 +7,7 @@ namespace MaritimeLegend {
 // World adapter around the original renderer. It owns only map residency and coordinate conversion.
 public sealed class StreamedSeaRuntime:IDisposable {
  readonly ManualSeaV2Runtime renderer;readonly StreamedSeaTerrain terrain;readonly StreamedSeaAtlas atlas;
- readonly StreamedSeaPorts ports;
+ readonly StreamedSeaPorts ports;readonly Texture2D zoneTexture;
  readonly GameState viewState=new GameState();readonly Mesh waterTile;readonly MaterialPropertyBlock properties=new MaterialPropertyBlock();
  readonly List<int> priority=new List<int>();readonly HashSet<int> retained=new HashSet<int>();readonly List<Display> display=new List<Display>();
  readonly Dictionary<long,StreamedHex> explored=new Dictionary<long,StreamedHex>();readonly Color[] fog=new Color[SeaExploration.Width*SeaExploration.Height];
@@ -22,6 +22,7 @@ public sealed class StreamedSeaRuntime:IDisposable {
   var text=Resources.Load<TextAsset>("Data/StreamedSeasV2/atlas");if(!text)throw new InvalidOperationException("Missing streamed regional atlas");atlas=JsonUtility.FromJson<StreamedSeaAtlas>(text.text);atlas.Validate();Resources.UnloadAsset(text);
   Map=new WorldMapManifest{version=1,worldId=WorldMap.Id,unitsPerDegree=32,chunkCells=64,columns=72,rows=32,ports=atlas.ports,chunks=new WorldChunkRecord[2304]};
   for(int i=0;i<2304;i++)Map.chunks[i]=new WorldChunkRecord{x=i%72,y=i/72,ocean=atlas.ocean[i],key="Data/StreamedSeasV2/Chunks/"+(i%72).ToString("00")+"_"+(i/72).ToString("00")};Map.Validate();
+  zoneTexture=new Texture2D(2304,1024,TextureFormat.R8,false,true){filterMode=FilterMode.Point,wrapMode=TextureWrapMode.Repeat};zoneTexture.LoadRawTextureData(Resources.Load<TextAsset>("Data/StreamedSeasV2/sea-zones").bytes);zoneTexture.Apply(false,true);
   terrain=new StreamedSeaTerrain(atlas);Navigation=new StreamedSeaNavigation(terrain);FollowerNavigation=new StreamedSeaNavigation(terrain);
   renderer=new ManualSeaV2Runtime(parent,"Environment/StreamedSeasV2/Runtime",false){ExternalExploration=true};renderer.DrawTerrain=Draw;
   ports=new StreamedSeaPorts(parent,renderer.View,terrain);
@@ -47,9 +48,11 @@ public sealed class StreamedSeaRuntime:IDisposable {
    if(d>850)continue;retained.Add(key);if(d<=620){candidates.Add(Tuple.Create(key,d));display.Add(new Display{key=key,x=x*160,y=y*160});}if(d<=Mathf.Max(45,SightRadius+21))required.Add(key);
   }
   priority.AddRange(candidates.OrderBy(c=>c.Item2).Select(c=>c.Item1));terrain.Update(priority,retained,Time.realtimeSinceStartup);NavigationReady=required.All(terrain.Ready);
+  int followerCount=Math.Min(2,state.ships.Skip(1).Count(sh=>!sh.busy));
+  if(state.sailing.manualFollowers!=null&&state.sailing.manualFollowers.Length!=followerCount)state.sailing.manualFollowers=null;
   if(state.sailing.manualFollowers==null&&NavigationReady){
-   state.sailing.manualFollowers=new ManualFollowerState[2];var occupied=new List<Vector2>{new Vector2((float)state.seaX,(float)state.seaY)};
-   for(int i=0;i<2;i++){bool found=false;double px=state.seaX,py=state.seaY;
+   state.sailing.manualFollowers=new ManualFollowerState[followerCount];var occupied=new List<Vector2>{new Vector2((float)state.seaX,(float)state.seaY)};
+   for(int i=0;i<followerCount;i++){bool found=false;double px=state.seaX,py=state.seaY;
     for(int ring=0;ring<5&&!found;ring++)for(int k=0;k<32&&!found;k++){double a=state.heading+Math.PI+k*Math.PI/16;double x=WorldMap.Wrap(state.seaX+Math.Cos(a)*(14+ring*9)),y=WorldMap.ClampY(state.seaY-Math.Sin(a)*(14+ring*9));
      if(FollowerNavigation.Safe(x,y)&&occupied.All(p=>WorldMap.Distance(p.x,p.y,x,y)>12)){px=x;py=y;found=true;}}
     if(!found){state.sailing.manualFollowers=null;NavigationReady=false;return;}state.sailing.manualFollowers[i]=new ManualFollowerState{x=px,y=py,heading=state.heading};occupied.Add(new Vector2((float)px,(float)py));
@@ -93,14 +96,18 @@ public sealed class StreamedSeaRuntime:IDisposable {
   for(int y=0;y<64;y++)for(int x=0;x<96;x++){var key=FogKey(q+x-48,r+y-32);int value=explored.TryGetValue(key,out var h)?h.value:0;float a=SeaExploration.FogOpacity(value);fog[y*96+x]=new Color(a,a,a,1);}renderer.SetExploration(fog,new Vector2(q,r));
  }
  public void Render(GameState state,float opening){
+  renderer.SetFleetTypes(state.ships.Where(sh=>!sh.busy).Take(3).Select(sh=>sh.type).ToArray());
   Update(state);var uv=Local(state.seaX,state.seaY);viewState.seaX=uv.x;viewState.seaY=uv.y;viewState.heading=state.heading;viewState.trim=state.trim;viewState.wind=state.wind;
   viewState.sailing.cloudSeed=state.sailing.cloudSeed;viewState.sailing.cloudOffsetX=state.sailing.cloudOffsetX;viewState.sailing.cloudOffsetZ=state.sailing.cloudOffsetZ;
-  for(int i=0;i<2;i++){var f=state.sailing.manualFollowers?[i];var pos=f==null?uv:Local(f.x,f.y);var proxy=viewState.sailing.manualFollowers[i];proxy.x=pos.x;proxy.y=pos.y;proxy.heading=f==null?state.heading:f.heading;}
-  ports.SetActive(true);ports.Update(Map.ports,focusX,focusY,CitySightRadius,renderer.SkyMode);
-  Shader.SetGlobalFloat("_SeaLargeWorld",1);try{renderer.Render(viewState,opening);}finally{Shader.SetGlobalFloat("_SeaLargeWorld",0);}
+  int count=state.sailing.manualFollowers?.Length??0;
+  if(viewState.sailing.manualFollowers.Length!=count)viewState.sailing.manualFollowers=Enumerable.Range(0,count).Select(_=>new ManualFollowerState()).ToArray();
+  for(int i=0;i<count;i++){var f=state.sailing.manualFollowers[i];var pos=f==null?uv:Local(f.x,f.y);var proxy=viewState.sailing.manualFollowers[i];proxy.x=pos.x;proxy.y=pos.y;proxy.heading=f==null?state.heading:f.heading;}
+  ports.SetActive(true);ports.Update(Map.ports,focusX,focusY,CitySightRadius,renderer.SkyMode,state);
+  Shader.SetGlobalTexture("_SeaZoneMap",zoneTexture);Shader.SetGlobalFloat("_SeaLargeWorld",1);try{renderer.Render(viewState,opening);}finally{Shader.SetGlobalFloat("_SeaLargeWorld",0);}
  }
+ public bool HasPort(int id)=>ports.HasPort(id);
  public string HoverPort(Vector2 pointer)=>ports.Hover(pointer);
  public void Capture(string path)=>renderer.Capture(path);public void SetActive(bool active){renderer.SetActive(active);ports.SetActive(active);}
- public void Dispose(){ports.Dispose();terrain.Dispose();renderer.Dispose();UnityEngine.Object.Destroy(waterTile);}
+ public void Dispose(){UnityEngine.Object.Destroy(zoneTexture);ports.Dispose();terrain.Dispose();renderer.Dispose();UnityEngine.Object.Destroy(waterTile);}
 }
 }

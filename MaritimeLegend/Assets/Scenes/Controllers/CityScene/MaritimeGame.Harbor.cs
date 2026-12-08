@@ -17,7 +17,7 @@ public partial class MaritimeGame {
    if(s.atSea){seaOwner=null;Change("航海");}
   }
   Label(500,620,430,60,"配置自动航线与舰队运输。",small);
-  Label(990,620,430,60,"印度随机港外出发，驾驶三船纵队。",small);
+  Label(990,620,430,60,"从当前港口出海，驾驶自己的舰队。",small);
   if(Btn(740,710,440,54,"返回城市"))Change("城市");
  }
  void CycleHarborPort(int step){

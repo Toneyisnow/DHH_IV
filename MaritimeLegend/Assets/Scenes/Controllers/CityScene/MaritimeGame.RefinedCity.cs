@@ -35,11 +35,11 @@ public partial class MaritimeGame {
   TownArt("sidebar_background",new Rect(1580,0,340,1015));
   Label(62,58,400,60,"航海世家",townBrand);
   Label(66,116,400,36,"港湾 · "+c.ports[s.city].name,townCaption);
-  if(TownButton(new Rect(1178,58,330,58),"切换角色 · "+view.PixelWalker.CharacterName))view.CyclePlayerCharacter();
+  Label(1178,58,330,58,view.PixelWalker.CharacterName);
   if(view.PixelWalker.HasModularWardrobe){
    string[] slots={"头饰","披风","饰品"};for(int n=0;n<3;n++){
     int bit=1<<n;string caption=((view.PixelWalker.EquipmentMask&bit)!=0?"✓ ":"○ ")+slots[n];
-    if(TownButton(new Rect(1178+n*112,124,106,42),caption,"function_button",20))view.PixelWalker.ToggleEquipment(bit);
+    if(TownButton(new Rect(1178+n*112,124,106,42),caption,"function_button",20)){view.PixelWalker.ToggleEquipment(bit);s.appearance.equipmentMask=view.PixelWalker.EquipmentMask;Save(true);}
    }
   }
   foreach(var marker in view.Landmarks){
@@ -57,7 +57,7 @@ public partial class MaritimeGame {
   TownStat(396,"船体",(s.ships.Count==0?0:s.ships.Average(x=>x.hull)).ToString("0")+"%");
   TownStat(447,"船帆",(s.ships.Count==0?0:s.ships.Average(x=>x.sails)).ToString("0")+"%");
   TownStat(498,"舰船",s.ships.Count+" 艘");
-  TownStat(549,"货舱",g.Inventory.Weight(s.cargo)+" / "+s.cargo.capacity);
+  TownStat(549,"货仓",g.Inventory.Weight(s.cargo)+" / "+s.cargo.capacity);
   TownLabel(604,"持有金币");
   TownArt("data_bar_black_alt",new Rect(1610,656,280,44));Label(1628,660,240,34,s.gold.ToString("N0"),townNumber);
   Label(1614,713,266,37,"本港物产",townCaption);
@@ -78,7 +78,7 @@ public partial class MaritimeGame {
    TownArt("sidebar_background",new Rect(1200,470,350,510));
    string[] extra={"仓库","自动航线","任务","详情","切换天气","搭配 · "+view.PixelWalker.AppearanceName,"暂停 / ESC"};
    for(int i=0;i<extra.Length;i++)if(TownButton(new Rect(1226,500+i*66,298,54),extra[i])){
-    townFunctions=false;if(i==4)view.CycleWeather();else if(i==5)view.PixelWalker.CycleAppearance();else if(i==6)paused=true;else Change(extra[i]);
+    townFunctions=false;if(i==4)view.CycleWeather();else if(i==5){view.PixelWalker.CycleAppearance();s.appearance.wardrobeIndex=view.PixelWalker.AppearanceIndex;s.appearance.equipmentMask=view.PixelWalker.EquipmentMask;Save(true);}else if(i==6)paused=true;else Change(extra[i]);
    }
   }
  }

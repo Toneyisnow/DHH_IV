@@ -73,6 +73,21 @@ public static class WorldSailingChecks {
   var exactNav=new MaritimeLegend.StreamedSeaNavigation(field);field.known=false;exactNav.ResolveMove(8000,2500,8001,2500,out x,out y);Near(x,8000,"streamed unknown holds position");Check(exactNav.Loading,"streamed unknown requests wait");field.known=true;
   exactNav.ResolveMove(WorldMap.Width-.2,2560,WorldMap.Width+.2,2560,out x,out y);Check(x<.201&&x>.199,"original collision kernel across east seam");
   exactNav.ResolveMove(8000,5120,8001,5122,out x,out y);Near(y,5120,"original collision kernel polar clamp");Check(x>8000.99,"original collision kernel wall tangent");
+  // WorldSession can tick between Depart and the sailing renderer binding its map.
+  foreach(bool preferWorld in new[]{true,false}){
+   var departing=GameService.New(catalog,0,0,"休闲",StateFactory.Appearance(catalog),"Departure discovery",74);
+   departing.pendingEvents.Clear();departing.sailing.preferWorldMap=preferWorld;
+   var departingGame=new GameService(catalog,departing);departingGame.Depart(1);
+   departing.discovered.Clear(); // Even the departure port must wait for map binding.
+   departingGame.DiscoverNearbyCities();departingGame.Workflow.Advance(.01,false);
+   Check(departing.discovered.Count==0&&!departingGame.TryTakeCityDiscovery(out _),"departure does not discover cities using placeholder coordinates");
+   var pending=JsonUtility.FromJson<GameState>(JsonUtility.ToJson(departing));
+   var pendingGame=new GameService(catalog,pending);pendingGame.DiscoverNearbyCities();
+   Check(pending.discovered.Count==0&&!pendingGame.TryTakeCityDiscovery(out _),"unbound departure save does not discover cities on reload");
+   departingGame.EnterStreamedSailing(map);departingGame.DiscoverNearbyCities();
+   Check(departing.discovered.Contains(departing.seaFrom),"discovery resumes after map binding");
+   foreach(int id in departing.discovered){var p=map.Port(id);Check(WorldMap.Distance(departing.seaX,departing.seaY,p.x,p.y)<departingGame.WorldCityDiscoveryRadius,"departure discovers only cities within actual map vision");}
+  }
   // Discovery uses half of fog vision by default, persists, and only queues a first-time notice.
   var discoveryState=GameService.New(catalog,0,0,"休闲",StateFactory.Appearance(catalog),"Discovery checks",73);
   var discoveryGame=new GameService(catalog,discoveryState);discoveryState.pendingEvents.Clear();discoveryState.atSea=true;

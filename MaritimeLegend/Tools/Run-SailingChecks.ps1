@@ -15,6 +15,7 @@ $csproj=@"
   <Compile Include="$assets/Tests/EditMode/Editor/ManualSailingChecks.cs" />
   <Compile Include="$assets/Tests/EditMode/Editor/SailingArchitectureChecks.cs" />
   <Compile Include="$assets/Tests/EditMode/Editor/WorldSailingChecks.cs" />
+  <Compile Include="$assets/Tests/EditMode/Editor/PlayableChecks.cs" />
   <Compile Include="$adapter" />
  </ItemGroup>
 </Project>

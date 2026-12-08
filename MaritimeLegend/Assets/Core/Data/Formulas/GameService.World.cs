@@ -4,7 +4,7 @@ using System.Linq;
 namespace MaritimeLegend.Domain {
 public partial class GameService : IMarketService,IProductionService {
         public readonly GameWorkflow Workflow; public readonly Catalog C; public readonly GameState S; public readonly InventoryService Inventory; public readonly SkillResolver Skills; readonly QualityRoller quality;
-        public GameService(Catalog c,GameState s){C=c;S=s;Skills=new SkillResolver(c);quality=new QualityRoller(c);Inventory=new InventoryService(c);EnsurePortStates();EnsureSailingState();EnsureTradeInventories();Workflow=new GameWorkflow(this);}
+        public GameService(Catalog c,GameState s){C=c;S=s;Skills=new SkillResolver(c);quality=new QualityRoller(c);Inventory=new InventoryService(c);EnsurePortStates();EnsureMarketProducts();EnsureSailingState();EnsureTradeInventories();Workflow=new GameWorkflow(this);}
         public void Tick(double real,bool paused){Workflow.Advance(real,paused);}
         readonly Queue<int> cityDiscoveries=new Queue<int>();
         public bool TryTakeCityDiscovery(out int city){if(cityDiscoveries.Count==0){city=-1;return false;}city=cityDiscoveries.Dequeue();return true;}

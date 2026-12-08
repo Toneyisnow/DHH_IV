@@ -2,12 +2,12 @@
   "values": [
     {
       "id": "expectedProducts",
-      "value": 50,
+      "value": 53,
       "usage": "Load();c.Validate();Check(c.products.Length==50,\"50 products including flagship instrument; "
     },
     {
       "id": "expectedPorts",
-      "value": 19,
+      "value": 163,
       "usage": "s in requested table\");Check(c.ports.Length==8&&c.partners.Length==12&&c.recipes.Length==33"
     },
     {

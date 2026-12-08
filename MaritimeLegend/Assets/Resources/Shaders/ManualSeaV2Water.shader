@@ -15,6 +15,7 @@ Shader "Maritime/ManualSeaV2/Water" {
  #pragma target 3.0
  #include "UnityCG.cginc"
  #include "ManualSeaV2Clouds.cginc"
+ sampler2D _SeaZoneMap;
  sampler2D _DepthMap;float4 _MapBounds,_DeepColor,_ShallowColor,_SkyTint,_SunColor,_SunDirection,_ViewForward;
  float _WaveSpeed,_WaveLength,_WaveStrength,_FoamStrength,_PreviewTime,_Evening,_Night,_SeaLargeWorld;
  struct v2f{float4 pos:SV_POSITION;float3 world:TEXCOORD0;};
@@ -46,6 +47,7 @@ Shader "Maritime/ManualSeaV2/Water" {
   float3 reflected=reflect(-view,normal);float fresnel=.10+.5*pow(1-saturate(dot(normal,view)),4);
   float3 col=lerp(_ShallowColor.rgb,_DeepColor.rgb,smoothstep(.1,11,depth));col*=.91+swell*.055+detail*.003;
   float skyMix=fresnel+_Evening*.16;
+  if(_SeaLargeWorld>.5){float zone=tex2D(_SeaZoneMap,float2(frac(p.x/11520),saturate(p.y/5120))).r*255;col*=lerp(float3(1,1,1),float3(.62,.72,.88),step(1.5,zone));}
   col=lerp(col,_SkyTint.rgb,skyMix);
   float alignment=saturate(dot(reflected,normalize(_SunDirection.xyz)));
   float glint=pow(alignment,48)*.42+pow(alignment,12)*.08;

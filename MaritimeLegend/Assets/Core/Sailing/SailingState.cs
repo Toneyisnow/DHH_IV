@@ -8,6 +8,7 @@ namespace MaritimeLegend.Domain {
         public bool preferWorldMap=true;
         public PreviousManualVoyage suspendedWorldVoyage;
         public int worldCoordinateVersion;
+        public int savedExplorationCount,savedDiscoveryCount;
         public PreviousManualVoyage previousManualVoyage;
         public List<WorldExploredChunk> worldExploration=new List<WorldExploredChunk>();
         public List<StreamedHex> streamedExploration=new List<StreamedHex>();

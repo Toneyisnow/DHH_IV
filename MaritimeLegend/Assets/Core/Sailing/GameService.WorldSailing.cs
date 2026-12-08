@@ -22,7 +22,9 @@ public partial class GameService {
  bool PortInManualVision(int id,double legacyVision){
   if(WorldSailing){if(WorldMapData==null)return false;var p=WorldMapData.Port(id);return WorldMap.Distance(S.seaX,S.seaY,p.x,p.y)<WorldCityDiscoveryRadius;}
   if(S.sailing.manualMapId=="indian_ocean"||S.sailing.manualMapId=="southeast_asia_v2")return RegionalPortDistance!=null&&RegionalPortDistance(id)<Math.Max(12,Math.Min(480,legacyVision*960))*CityDiscoveryVisionFraction;
-  var old=C.ports[id];return Math.Sqrt(Math.Pow(old.x-S.seaX,2)+Math.Pow(old.y-S.seaY,2))<legacyVision*CityDiscoveryVisionFraction;
+  // Depart temporarily stores legacy overview coordinates until the manual map binds.
+  // They do not represent distances in the rendered sea or its fog of war.
+  return false;
  }
  public void EnterWorldSailing(WorldMapManifest map){
   map.Validate();WorldMapData=map;
@@ -43,6 +45,7 @@ public partial class GameService {
   double total=0;
   for(double left=dt;left>1e-9;){double step=Math.Min(left,1.0/60);left-=step;
    nav.ResolveMove(S.seaX,S.seaY,S.seaX+Math.Cos(S.heading)*speed*step,S.seaY-Math.Sin(S.heading)*speed*step,out double x,out double y);
+   if(!AllowSeaMove(S.seaX,S.seaY,x,y))break;
    S.seaX=x;S.seaY=y;total+=nav.Travel;if(nav.Loading){WorldStreamingBlocked=true;break;}
   }
   S.sailing.speed=dt>0?total/dt:0;

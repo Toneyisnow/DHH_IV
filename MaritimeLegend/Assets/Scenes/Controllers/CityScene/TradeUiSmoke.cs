@@ -7,7 +7,7 @@ using UnityEngine.UI;
 using MaritimeLegend.Domain;
 namespace MaritimeLegend {
 public sealed class TradeUiSmoke : MonoBehaviour {
- static void CapturePanel(string path,PortTradePanel panel){
+ internal static void CapturePanel(string path,PortTradePanel panel){
   var canvas=panel.GetComponentsInChildren<Canvas>().Single(x=>x.name=="PortTradeCanvas");var go=new GameObject("TradeCaptureCamera");var camera=go.AddComponent<Camera>();camera.orthographic=true;camera.orthographicSize=540;camera.nearClipPlane=.1f;camera.farClipPlane=2000;camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=Color.black;
   var nodes=canvas.GetComponentsInChildren<Transform>(true);var layers=nodes.Select(t=>t.gameObject.layer).ToArray();foreach(var node in nodes)node.gameObject.layer=31;camera.cullingMask=1<<31;
   var target=new RenderTexture(1920,1080,24);target.Create();camera.targetTexture=target;canvas.renderMode=RenderMode.ScreenSpaceCamera;canvas.worldCamera=camera;canvas.planeDistance=100;Canvas.ForceUpdateCanvases();camera.Render();for(int i=0;i<nodes.Length;i++)nodes[i].gameObject.layer=layers[i];

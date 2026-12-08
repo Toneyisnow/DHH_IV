@@ -65,7 +65,7 @@ internal sealed class SailingWorldOverview : IDisposable {
     SeaExploration.Hex((u-.5)*960,(.5-vv)*540,out q,out r);
     value=state.sailing.southeastAsiaExploration.At(q,r);
    }
-   int i=y*Width+x;int terrainX=Mathf.Clamp((int)(wx/10),0,Width-1),terrainY=Mathf.Clamp((int)(wy/10),0,Height-1);var color=palette[terrain[terrainY*Width+terrainX]];
+   int i=y*Width+x;int terrainX=Mathf.Clamp((int)(wx/10),0,Width-1),terrainY=Mathf.Clamp((int)(wy/10),0,Height-1);int kind=terrain[terrainY*Width+terrainX];var color=palette[kind];if(kind==0){int zone=SeaZones.At(wx,wy);color=zone==0?new Color32(40,145,157,255):zone==1?palette[0]:new Color32(23,49,91,255); }
    float visible=1-SeaExploration.FogOpacity(value);
    pixels[i]=new Color32((byte)(color.r*visible),(byte)(color.g*visible),(byte)(color.b*visible),255);
   }

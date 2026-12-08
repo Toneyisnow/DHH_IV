@@ -1,0 +1,4 @@
+城市缩略图取自现有航海城市模型布局，原始输出保留于本目录。
+生成入口：MaritimeLegend/Assets/Editor/PlayableCityArt.cs，Unity executeMethod MaritimeLegend.Editor.PlayableCityArt.Run。
+游戏资源：MaritimeLegend/Assets/Resources/Sprites/Cities/Sailing/{portId}.png。
+现阶段沿用已有模型风格；并非新的城市室内美术或完整城市场景。

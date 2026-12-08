@@ -1,0 +1,2125 @@
+{
+  "sample_step": 2.5,
+  "clearance": 5.167464114832536,
+  "ports": [
+    {
+      "id": 0,
+      "name": "里斯本",
+      "original_berth": [
+        5450.02,
+        3780.29
+      ],
+      "berth": [
+        5450.02,
+        3780.29
+      ],
+      "connected": true
+    },
+    {
+      "id": 1,
+      "name": "塞维利亚",
+      "original_berth": [
+        5565.9,
+        3688.7
+      ],
+      "berth": [
+        5565.9,
+        3688.7
+      ],
+      "connected": true
+    },
+    {
+      "id": 2,
+      "name": "威尼斯",
+      "original_berth": [
+        6224.56,
+        3947.83
+      ],
+      "berth": [
+        6224.56,
+        3947.83
+      ],
+      "connected": true
+    },
+    {
+      "id": 3,
+      "name": "亚历山大",
+      "original_berth": [
+        6717.4400000000005,
+        3558.4
+      ],
+      "berth": [
+        6717.4400000000005,
+        3558.4
+      ],
+      "connected": true
+    },
+    {
+      "id": 4,
+      "name": "伊斯坦布尔",
+      "original_berth": [
+        6672.5,
+        3817.5
+      ],
+      "berth": [
+        6672.5,
+        3817.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 5,
+      "name": "果阿",
+      "original_berth": [
+        7998.49,
+        2900.68
+      ],
+      "berth": [
+        7998.49,
+        2900.68
+      ],
+      "connected": true
+    },
+    {
+      "id": 6,
+      "name": "马六甲",
+      "original_berth": [
+        9072.5,
+        2752.5
+      ],
+      "berth": [
+        9072.5,
+        2752.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 7,
+      "name": "杭州",
+      "original_berth": [
+        9654.5,
+        3467.65
+      ],
+      "berth": [
+        9654.5,
+        3467.65
+      ],
+      "connected": true
+    },
+    {
+      "id": 8,
+      "name": "马尼拉",
+      "original_berth": [
+        9631.36,
+        3027.2
+      ],
+      "berth": [
+        9631.36,
+        3027.2
+      ],
+      "connected": true
+    },
+    {
+      "id": 9,
+      "name": "巴达维亚",
+      "original_berth": [
+        9174.2,
+        2371.66
+      ],
+      "berth": [
+        9174.2,
+        2371.66
+      ],
+      "connected": true
+    },
+    {
+      "id": 10,
+      "name": "巨港",
+      "original_berth": [
+        9158.57,
+        2423.07
+      ],
+      "berth": [
+        9158.57,
+        2423.07
+      ],
+      "connected": true
+    },
+    {
+      "id": 11,
+      "name": "泗水",
+      "original_berth": [
+        9368.0,
+        2331.75
+      ],
+      "berth": [
+        9368.0,
+        2331.75
+      ],
+      "connected": true
+    },
+    {
+      "id": 12,
+      "name": "文莱",
+      "original_berth": [
+        9410.0,
+        2746.8
+      ],
+      "berth": [
+        9410.0,
+        2746.8
+      ],
+      "connected": true
+    },
+    {
+      "id": 13,
+      "name": "望加锡",
+      "original_berth": [
+        9582.369999999999,
+        2376.77
+      ],
+      "berth": [
+        9582.369999999999,
+        2376.77
+      ],
+      "connected": true
+    },
+    {
+      "id": 14,
+      "name": "万鸦老",
+      "original_berth": [
+        9754.880000000001,
+        2607.68
+      ],
+      "berth": [
+        9754.880000000001,
+        2607.68
+      ],
+      "connected": true
+    },
+    {
+      "id": 15,
+      "name": "德尔纳特",
+      "original_berth": [
+        9832.41,
+        2574.03
+      ],
+      "berth": [
+        9832.41,
+        2574.03
+      ],
+      "connected": true
+    },
+    {
+      "id": 16,
+      "name": "安汶",
+      "original_berth": [
+        9854.26,
+        2455.35
+      ],
+      "berth": [
+        9854.26,
+        2455.35
+      ],
+      "connected": true
+    },
+    {
+      "id": 17,
+      "name": "嘉定",
+      "original_berth": [
+        9212.25,
+        2848.65
+      ],
+      "berth": [
+        9212.25,
+        2848.65
+      ],
+      "connected": true
+    },
+    {
+      "id": 18,
+      "name": "大城",
+      "original_berth": [
+        8997.5,
+        2980.0
+      ],
+      "berth": [
+        8997.5,
+        2980.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 19,
+      "name": "伦敦",
+      "original_berth": [
+        5825.0,
+        4182.5
+      ],
+      "berth": [
+        5825.0,
+        4182.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 20,
+      "name": "布里斯托尔",
+      "original_berth": [
+        5692.5,
+        4187.5
+      ],
+      "berth": [
+        5692.5,
+        4187.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 21,
+      "name": "都柏林",
+      "original_berth": [
+        5600.0,
+        4267.5
+      ],
+      "berth": [
+        5600.0,
+        4267.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 22,
+      "name": "爱丁堡",
+      "original_berth": [
+        5657.5,
+        4357.5
+      ],
+      "berth": [
+        5657.5,
+        4357.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 23,
+      "name": "阿姆斯特丹",
+      "original_berth": [
+        5905.0,
+        4240.0
+      ],
+      "berth": [
+        5905.0,
+        4240.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 24,
+      "name": "鹿特丹",
+      "original_berth": [
+        5885.0,
+        4217.5
+      ],
+      "berth": [
+        5885.0,
+        4217.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 25,
+      "name": "安特卫普",
+      "original_berth": [
+        5905.0,
+        4195.0
+      ],
+      "berth": [
+        5905.0,
+        4195.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 26,
+      "name": "布鲁日",
+      "original_berth": [
+        5860.0,
+        4200.0
+      ],
+      "berth": [
+        5860.0,
+        4200.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 27,
+      "name": "汉堡",
+      "original_berth": [
+        6050.0,
+        4285.0
+      ],
+      "berth": [
+        6050.0,
+        4285.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 28,
+      "name": "不来梅",
+      "original_berth": [
+        6022.5,
+        4297.5
+      ],
+      "berth": [
+        6022.5,
+        4297.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 29,
+      "name": "吕贝克",
+      "original_berth": [
+        6097.5,
+        4285.0
+      ],
+      "berth": [
+        6097.5,
+        4285.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 30,
+      "name": "哥本哈根",
+      "original_berth": [
+        6157.5,
+        4345.0
+      ],
+      "berth": [
+        6157.5,
+        4345.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 31,
+      "name": "奥斯陆",
+      "original_berth": [
+        6130.0,
+        4477.5
+      ],
+      "berth": [
+        6130.0,
+        4477.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 32,
+      "name": "卑尔根",
+      "original_berth": [
+        5937.5,
+        4632.5
+      ],
+      "berth": [
+        5937.5,
+        4632.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 33,
+      "name": "斯德哥尔摩",
+      "original_berth": [
+        6357.5,
+        4457.5
+      ],
+      "berth": [
+        6357.5,
+        4457.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 34,
+      "name": "里加",
+      "original_berth": [
+        6550.0,
+        4390.0
+      ],
+      "berth": [
+        6550.0,
+        4390.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 35,
+      "name": "但泽",
+      "original_berth": [
+        6332.5,
+        4300.0
+      ],
+      "berth": [
+        6332.5,
+        4300.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 36,
+      "name": "维斯比",
+      "original_berth": [
+        6345.0,
+        4402.5
+      ],
+      "berth": [
+        6345.0,
+        4402.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 37,
+      "name": "哥德堡",
+      "original_berth": [
+        6137.5,
+        4407.5
+      ],
+      "berth": [
+        6137.5,
+        4407.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 38,
+      "name": "圣彼得堡",
+      "original_berth": [
+        6715.0,
+        4477.5
+      ],
+      "berth": [
+        6715.0,
+        4477.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 39,
+      "name": "波尔图",
+      "original_berth": [
+        5462.5,
+        3872.5
+      ],
+      "berth": [
+        5462.5,
+        3872.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 40,
+      "name": "加的斯",
+      "original_berth": [
+        5535.0,
+        3690.0
+      ],
+      "berth": [
+        5535.0,
+        3690.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 41,
+      "name": "马拉加",
+      "original_berth": [
+        5612.5,
+        3697.5
+      ],
+      "berth": [
+        5612.5,
+        3697.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 42,
+      "name": "瓦伦西亚",
+      "original_berth": [
+        5767.5,
+        3807.5
+      ],
+      "berth": [
+        5767.5,
+        3807.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 43,
+      "name": "巴塞罗那",
+      "original_berth": [
+        5857.5,
+        3875.0
+      ],
+      "berth": [
+        5857.5,
+        3875.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 44,
+      "name": "比斯开",
+      "original_berth": [
+        5637.5,
+        3970.0
+      ],
+      "berth": [
+        5637.5,
+        3970.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 45,
+      "name": "波尔多",
+      "original_berth": [
+        5717.5,
+        4075.0
+      ],
+      "berth": [
+        5717.5,
+        4075.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 46,
+      "name": "南特",
+      "original_berth": [
+        5692.5,
+        4095.0
+      ],
+      "berth": [
+        5692.5,
+        4095.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 47,
+      "name": "拉罗谢尔",
+      "original_berth": [
+        5747.5,
+        4082.5
+      ],
+      "berth": [
+        5747.5,
+        4082.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 48,
+      "name": "毕尔巴鄂",
+      "original_berth": [
+        5667.5,
+        3950.0
+      ],
+      "berth": [
+        5667.5,
+        3950.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 49,
+      "name": "拉斯帕尔马斯",
+      "original_berth": [
+        5325.0,
+        3385.0
+      ],
+      "berth": [
+        5325.0,
+        3385.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 50,
+      "name": "马德拉",
+      "original_berth": [
+        5220.0,
+        3602.5
+      ],
+      "berth": [
+        5220.0,
+        3602.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 51,
+      "name": "马赛",
+      "original_berth": [
+        5925.0,
+        3882.5
+      ],
+      "berth": [
+        5925.0,
+        3882.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 52,
+      "name": "热那亚",
+      "original_berth": [
+        6052.5,
+        3912.5
+      ],
+      "berth": [
+        6052.5,
+        3912.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 53,
+      "name": "比萨",
+      "original_berth": [
+        6082.5,
+        3907.5
+      ],
+      "berth": [
+        6082.5,
+        3907.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 54,
+      "name": "那不勒斯",
+      "original_berth": [
+        6232.5,
+        3905.0
+      ],
+      "berth": [
+        6232.5,
+        3905.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 55,
+      "name": "锡拉库萨",
+      "original_berth": [
+        6250.0,
+        3747.5
+      ],
+      "berth": [
+        6250.0,
+        3747.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 56,
+      "name": "巴勒莫",
+      "original_berth": [
+        6190.0,
+        3780.0
+      ],
+      "berth": [
+        6190.0,
+        3780.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 57,
+      "name": "佛罗伦萨",
+      "original_berth": [
+        6107.5,
+        3890.0
+      ],
+      "berth": [
+        6107.5,
+        3890.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 58,
+      "name": "雅典",
+      "original_berth": [
+        6472.5,
+        3752.5
+      ],
+      "berth": [
+        6472.5,
+        3752.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 59,
+      "name": "坎迪亚",
+      "original_berth": [
+        6575.0,
+        3687.5
+      ],
+      "berth": [
+        6575.0,
+        3687.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 60,
+      "name": "塞浦路斯",
+      "original_berth": [
+        6827.5,
+        3667.5
+      ],
+      "berth": [
+        6827.5,
+        3667.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 61,
+      "name": "杜布罗夫尼克",
+      "original_berth": [
+        6330.0,
+        3890.0
+      ],
+      "berth": [
+        6330.0,
+        3890.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 62,
+      "name": "萨洛尼卡",
+      "original_berth": [
+        6435.0,
+        3840.0
+      ],
+      "berth": [
+        6435.0,
+        3840.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 63,
+      "name": "贝鲁特",
+      "original_berth": [
+        6895.0,
+        3645.0
+      ],
+      "berth": [
+        6895.0,
+        3645.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 64,
+      "name": "开罗",
+      "original_berth": [
+        6770.0,
+        3527.5
+      ],
+      "berth": [
+        6770.0,
+        3527.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 65,
+      "name": "雅法",
+      "original_berth": [
+        6895.0,
+        3607.5
+      ],
+      "berth": [
+        6895.0,
+        3607.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 66,
+      "name": "的黎波里",
+      "original_berth": [
+        6180.0,
+        3612.5
+      ],
+      "berth": [
+        6180.0,
+        3612.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 67,
+      "name": "突尼斯",
+      "original_berth": [
+        6090.0,
+        3737.5
+      ],
+      "berth": [
+        6090.0,
+        3737.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 68,
+      "name": "阿尔及尔",
+      "original_berth": [
+        5857.5,
+        3740.0
+      ],
+      "berth": [
+        5857.5,
+        3740.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 69,
+      "name": "休达",
+      "original_berth": [
+        5592.5,
+        3672.5
+      ],
+      "berth": [
+        5592.5,
+        3672.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 70,
+      "name": "阿尔金",
+      "original_berth": [
+        5310.0,
+        3197.5
+      ],
+      "berth": [
+        5310.0,
+        3197.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 71,
+      "name": "佛得角",
+      "original_berth": [
+        5075.0,
+        3027.5
+      ],
+      "berth": [
+        5075.0,
+        3027.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 72,
+      "name": "比绍",
+      "original_berth": [
+        5285.0,
+        2952.5
+      ],
+      "berth": [
+        5285.0,
+        2952.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 73,
+      "name": "阿比让",
+      "original_berth": [
+        5657.5,
+        2702.5
+      ],
+      "berth": [
+        5657.5,
+        2702.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 74,
+      "name": "圣乔治",
+      "original_berth": [
+        5750.0,
+        2715.0
+      ],
+      "berth": [
+        5750.0,
+        2715.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 75,
+      "name": "贝宁",
+      "original_berth": [
+        5840.0,
+        2635.0
+      ],
+      "berth": [
+        5840.0,
+        2635.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 76,
+      "name": "圣多美",
+      "original_berth": [
+        5842.5,
+        2597.5
+      ],
+      "berth": [
+        5842.5,
+        2597.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 77,
+      "name": "罗安达",
+      "original_berth": [
+        5945.0,
+        2232.5
+      ],
+      "berth": [
+        5945.0,
+        2232.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 78,
+      "name": "本格拉",
+      "original_berth": [
+        5947.5,
+        2195.0
+      ],
+      "berth": [
+        5947.5,
+        2195.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 79,
+      "name": "弗里敦",
+      "original_berth": [
+        5337.5,
+        2832.5
+      ],
+      "berth": [
+        5337.5,
+        2832.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 80,
+      "name": "杜阿拉",
+      "original_berth": [
+        5812.5,
+        2647.5
+      ],
+      "berth": [
+        5812.5,
+        2647.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 81,
+      "name": "开普敦",
+      "original_berth": [
+        6325.0,
+        1510.0
+      ],
+      "berth": [
+        6325.0,
+        1510.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 82,
+      "name": "索法拉",
+      "original_berth": [
+        6900.0,
+        1902.5
+      ],
+      "berth": [
+        6900.0,
+        1902.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 83,
+      "name": "莫桑比克",
+      "original_berth": [
+        7060.0,
+        2080.0
+      ],
+      "berth": [
+        7060.0,
+        2080.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 84,
+      "name": "蒙巴萨",
+      "original_berth": [
+        6985.0,
+        2415.0
+      ],
+      "berth": [
+        6985.0,
+        2415.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 85,
+      "name": "马林迪",
+      "original_berth": [
+        6997.5,
+        2470.0
+      ],
+      "berth": [
+        6997.5,
+        2470.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 86,
+      "name": "摩加迪沙",
+      "original_berth": [
+        7230.0,
+        2585.0
+      ],
+      "berth": [
+        7230.0,
+        2585.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 87,
+      "name": "桑给巴尔",
+      "original_berth": [
+        7015.0,
+        2355.0
+      ],
+      "berth": [
+        7015.0,
+        2355.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 88,
+      "name": "基尔瓦",
+      "original_berth": [
+        7025.0,
+        2272.5
+      ],
+      "berth": [
+        7025.0,
+        2272.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 89,
+      "name": "马达加斯加",
+      "original_berth": [
+        7340.0,
+        1890.0
+      ],
+      "berth": [
+        7340.0,
+        1890.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 90,
+      "name": "纳塔尔",
+      "original_berth": [
+        6782.5,
+        1665.0
+      ],
+      "berth": [
+        6782.5,
+        1665.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 91,
+      "name": "亚丁",
+      "original_berth": [
+        7055.0,
+        2962.5
+      ],
+      "berth": [
+        7055.0,
+        2962.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 92,
+      "name": "马斯喀特",
+      "original_berth": [
+        7577.5,
+        3195.0
+      ],
+      "berth": [
+        7577.5,
+        3195.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 93,
+      "name": "霍尔木兹",
+      "original_berth": [
+        7400.0,
+        3427.5
+      ],
+      "berth": [
+        7400.0,
+        3427.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 94,
+      "name": "巴士拉",
+      "original_berth": [
+        7315.0,
+        3517.5
+      ],
+      "berth": [
+        7315.0,
+        3517.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 95,
+      "name": "吉达",
+      "original_berth": [
+        6995.0,
+        3232.5
+      ],
+      "berth": [
+        6995.0,
+        3232.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 96,
+      "name": "苏伊士",
+      "original_berth": [
+        6802.5,
+        3517.5
+      ],
+      "berth": [
+        6802.5,
+        3517.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 97,
+      "name": "马萨瓦",
+      "original_berth": [
+        7025.0,
+        3060.0
+      ],
+      "berth": [
+        7025.0,
+        3060.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 98,
+      "name": "索科特拉",
+      "original_berth": [
+        7465.0,
+        3032.5
+      ],
+      "berth": [
+        7465.0,
+        3032.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 99,
+      "name": "卡利卡特",
+      "original_berth": [
+        8002.5,
+        2870.0
+      ],
+      "berth": [
+        8002.5,
+        2870.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 100,
+      "name": "科钦",
+      "original_berth": [
+        8012.5,
+        2827.5
+      ],
+      "berth": [
+        8012.5,
+        2827.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 101,
+      "name": "锡兰",
+      "original_berth": [
+        8367.5,
+        2732.5
+      ],
+      "berth": [
+        8367.5,
+        2732.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 102,
+      "name": "第乌",
+      "original_berth": [
+        7880.0,
+        3060.0
+      ],
+      "berth": [
+        7880.0,
+        3060.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 103,
+      "name": "坎贝",
+      "original_berth": [
+        7927.5,
+        3025.0
+      ],
+      "berth": [
+        7927.5,
+        3025.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 104,
+      "name": "孟买",
+      "original_berth": [
+        7900.0,
+        3012.5
+      ],
+      "berth": [
+        7900.0,
+        3012.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 105,
+      "name": "亚齐",
+      "original_berth": [
+        8815.0,
+        2742.5
+      ],
+      "berth": [
+        8815.0,
+        2742.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 106,
+      "name": "班达",
+      "original_berth": [
+        9917.5,
+        2415.0
+      ],
+      "berth": [
+        9917.5,
+        2415.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 107,
+      "name": "帝力",
+      "original_berth": [
+        9780.0,
+        2287.5
+      ],
+      "berth": [
+        9780.0,
+        2287.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 108,
+      "name": "巴厘岛",
+      "original_berth": [
+        9442.5,
+        2277.5
+      ],
+      "berth": [
+        9442.5,
+        2277.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 109,
+      "name": "占碑",
+      "original_berth": [
+        9087.5,
+        2532.5
+      ],
+      "berth": [
+        9087.5,
+        2532.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 110,
+      "name": "澳门",
+      "original_berth": [
+        9400.0,
+        3270.0
+      ],
+      "berth": [
+        9400.0,
+        3270.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 111,
+      "name": "泉州",
+      "original_berth": [
+        9562.5,
+        3357.5
+      ],
+      "berth": [
+        9562.5,
+        3357.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 112,
+      "name": "宁波",
+      "original_berth": [
+        9675.0,
+        3510.0
+      ],
+      "berth": [
+        9675.0,
+        3510.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 113,
+      "name": "福州",
+      "original_berth": [
+        9595.0,
+        3385.0
+      ],
+      "berth": [
+        9595.0,
+        3385.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 114,
+      "name": "广州",
+      "original_berth": [
+        9432.5,
+        3272.5
+      ],
+      "berth": [
+        9432.5,
+        3272.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 115,
+      "name": "安平",
+      "original_berth": [
+        9592.5,
+        3287.5
+      ],
+      "berth": [
+        9592.5,
+        3287.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 116,
+      "name": "淡水",
+      "original_berth": [
+        9632.5,
+        3377.5
+      ],
+      "berth": [
+        9632.5,
+        3377.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 117,
+      "name": "基隆",
+      "original_berth": [
+        9677.5,
+        3342.5
+      ],
+      "berth": [
+        9677.5,
+        3342.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 118,
+      "name": "长崎",
+      "original_berth": [
+        9925.0,
+        3620.0
+      ],
+      "berth": [
+        9925.0,
+        3620.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 119,
+      "name": "大阪",
+      "original_berth": [
+        10085.0,
+        3680.0
+      ],
+      "berth": [
+        10085.0,
+        3680.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 120,
+      "name": "堺",
+      "original_berth": [
+        10080.0,
+        3650.0
+      ],
+      "berth": [
+        10080.0,
+        3650.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 121,
+      "name": "江户",
+      "original_berth": [
+        10240.0,
+        3695.0
+      ],
+      "berth": [
+        10240.0,
+        3695.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 122,
+      "name": "那霸",
+      "original_berth": [
+        9847.5,
+        3397.5
+      ],
+      "berth": [
+        9847.5,
+        3397.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 123,
+      "name": "汉城",
+      "original_berth": [
+        9815.0,
+        3757.5
+      ],
+      "berth": [
+        9815.0,
+        3757.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 124,
+      "name": "釜山",
+      "original_berth": [
+        9890.0,
+        3682.5
+      ],
+      "berth": [
+        9890.0,
+        3682.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 125,
+      "name": "沂州",
+      "original_berth": [
+        9740.0,
+        3832.5
+      ],
+      "berth": [
+        9740.0,
+        3832.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 126,
+      "name": "安南",
+      "original_berth": [
+        9222.5,
+        3075.0
+      ],
+      "berth": [
+        9222.5,
+        3075.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 127,
+      "name": "河内",
+      "original_berth": [
+        9207.5,
+        3172.5
+      ],
+      "berth": [
+        9207.5,
+        3172.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 128,
+      "name": "哈瓦那",
+      "original_berth": [
+        3122.5,
+        3307.5
+      ],
+      "berth": [
+        3122.5,
+        3307.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 129,
+      "name": "圣地亚哥",
+      "original_berth": [
+        3330.0,
+        3200.0
+      ],
+      "berth": [
+        3330.0,
+        3200.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 130,
+      "name": "圣多明各",
+      "original_berth": [
+        3522.5,
+        3152.5
+      ],
+      "berth": [
+        3522.5,
+        3152.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 131,
+      "name": "牙买加",
+      "original_berth": [
+        3307.5,
+        3137.5
+      ],
+      "berth": [
+        3307.5,
+        3137.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 132,
+      "name": "韦拉克鲁斯",
+      "original_berth": [
+        2730.0,
+        3217.5
+      ],
+      "berth": [
+        2730.0,
+        3217.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 133,
+      "name": "梅里达",
+      "original_berth": [
+        2882.5,
+        3277.5
+      ],
+      "berth": [
+        2882.5,
+        3277.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 134,
+      "name": "特鲁希略",
+      "original_berth": [
+        3007.5,
+        3080.0
+      ],
+      "berth": [
+        3007.5,
+        3080.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 135,
+      "name": "巴拿马",
+      "original_berth": [
+        3230.0,
+        2862.5
+      ],
+      "berth": [
+        3230.0,
+        2862.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 136,
+      "name": "波托贝洛",
+      "original_berth": [
+        3215.0,
+        2890.0
+      ],
+      "berth": [
+        3215.0,
+        2890.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 137,
+      "name": "卡塔赫纳",
+      "original_berth": [
+        3307.5,
+        2915.0
+      ],
+      "berth": [
+        3307.5,
+        2915.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 138,
+      "name": "加拉加斯",
+      "original_berth": [
+        3615.0,
+        2900.0
+      ],
+      "berth": [
+        3615.0,
+        2900.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 139,
+      "name": "马拉开波",
+      "original_berth": [
+        3472.5,
+        2927.5
+      ],
+      "berth": [
+        3472.5,
+        2927.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 140,
+      "name": "玛格丽塔",
+      "original_berth": [
+        3717.5,
+        2920.0
+      ],
+      "berth": [
+        3717.5,
+        2920.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 141,
+      "name": "危地马拉",
+      "original_berth": [
+        2855.0,
+        2995.0
+      ],
+      "berth": [
+        2855.0,
+        2995.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 142,
+      "name": "伯南布哥",
+      "original_berth": [
+        4650.0,
+        2297.5
+      ],
+      "berth": [
+        4650.0,
+        2297.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 143,
+      "name": "巴伊亚",
+      "original_berth": [
+        4527.5,
+        2137.5
+      ],
+      "berth": [
+        4527.5,
+        2137.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 144,
+      "name": "里约热内卢",
+      "original_berth": [
+        4380.0,
+        1817.5
+      ],
+      "berth": [
+        4380.0,
+        1817.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 145,
+      "name": "卡宴",
+      "original_berth": [
+        4090.0,
+        2722.5
+      ],
+      "berth": [
+        4090.0,
+        2722.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 146,
+      "name": "布宜诺斯艾利斯",
+      "original_berth": [
+        3912.5,
+        1450.0
+      ],
+      "berth": [
+        3912.5,
+        1450.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 147,
+      "name": "蒙得维的亚",
+      "original_berth": [
+        3967.5,
+        1437.5
+      ],
+      "berth": [
+        3967.5,
+        1437.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 148,
+      "name": "卡亚俄",
+      "original_berth": [
+        3282.5,
+        2175.0
+      ],
+      "berth": [
+        3282.5,
+        2175.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 149,
+      "name": "瓦尔帕莱索",
+      "original_berth": [
+        3462.5,
+        1507.5
+      ],
+      "berth": [
+        3462.5,
+        1507.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 150,
+      "name": "利马",
+      "original_berth": [
+        3300.0,
+        2150.0
+      ],
+      "berth": [
+        3300.0,
+        2150.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 151,
+      "name": "马拉尼昂",
+      "original_berth": [
+        4345.0,
+        2487.5
+      ],
+      "berth": [
+        4345.0,
+        2487.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 152,
+      "name": "波士顿",
+      "original_berth": [
+        3500.0,
+        3915.0
+      ],
+      "berth": [
+        3500.0,
+        3915.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 153,
+      "name": "纽约",
+      "original_berth": [
+        3400.0,
+        3850.0
+      ],
+      "berth": [
+        3400.0,
+        3850.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 154,
+      "name": "魁北克",
+      "original_berth": [
+        3520.0,
+        3952.5
+      ],
+      "berth": [
+        3520.0,
+        3952.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 155,
+      "name": "圣弗朗西斯科",
+      "original_berth": [
+        1830.0,
+        3765.0
+      ],
+      "berth": [
+        1830.0,
+        3765.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 156,
+      "name": "阿卡普尔科",
+      "original_berth": [
+        2560.0,
+        3092.5
+      ],
+      "berth": [
+        2560.0,
+        3092.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 157,
+      "name": "悉尼",
+      "original_berth": [
+        10607.5,
+        1475.0
+      ],
+      "berth": [
+        10607.5,
+        1475.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 158,
+      "name": "霍巴特",
+      "original_berth": [
+        10482.5,
+        1170.0
+      ],
+      "berth": [
+        10482.5,
+        1170.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 159,
+      "name": "奥克兰",
+      "original_berth": [
+        11360.0,
+        1387.5
+      ],
+      "berth": [
+        11360.0,
+        1387.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 160,
+      "name": "苏瓦",
+      "original_berth": [
+        11475.0,
+        1972.5
+      ],
+      "berth": [
+        11475.0,
+        1972.5
+      ],
+      "connected": true
+    },
+    {
+      "id": 161,
+      "name": "关岛",
+      "original_berth": [
+        10385.0,
+        2995.0
+      ],
+      "berth": [
+        10385.0,
+        2995.0
+      ],
+      "connected": true
+    },
+    {
+      "id": 162,
+      "name": "塔希提",
+      "original_berth": [
+        970.0,
+        2005.0
+      ],
+      "berth": [
+        970.0,
+        2005.0
+      ],
+      "connected": true
+    }
+  ]
+}

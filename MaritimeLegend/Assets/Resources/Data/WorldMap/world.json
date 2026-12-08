@@ -1,1 +1,1316 @@
-{"version":1,"worldId":"world_v1","unitsPerDegree":32,"chunkCells":64,"columns":72,"rows":32,"source":"Natural Earth 1:50m land, public domain; stylized relief; coarse coastal berths","oceanBits":"AwAAAAAAAACADwAAHgAAAACA/38M/AAAAACA//8fMP8fDgDM//8PAP//8/+H//8Pxv//8f+H/P8P/v+H+f8M/P8P/v+X/38I/v8H/H/8/wMY//8H+D/4/wMw/5kf8D/A/wPQAJgf4B8A/gMAAPwP4BMA/gMAGP4HwBCA+wAACP4HwBwAeQBAyP8BwA8AOwAAx/8B8AGAIwAA5/8D+AAAAwCA/38APgAAAwDMxx8APgAAAMD8xw8A/wAAAID8/wcAfwAAAAD+/wcAPwAAAAD+/wOAHwAAAAD+/wMAHAEAAAD4/AEA/AEAAAAwwAAA/AEAAAAAAAAA8AEAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAADgAAAAA/wMAABwYAADw","ports":[{"id":0,"name":"里斯本","x":5455.0,"y":3787.5,"longitude":-9.14,"latitude":38.72},{"id":1,"name":"塞维利亚","x":5550.0,"y":3722.5,"longitude":-6.3,"latitude":36.6},{"id":2,"name":"威尼斯","x":6165.0,"y":4005.0,"longitude":12.33,"latitude":45.44},{"id":3,"name":"亚历山大","x":6712.5,"y":3565.0,"longitude":29.92,"latitude":31.2},{"id":4,"name":"伊斯坦布尔","x":6687.5,"y":3887.5,"longitude":28.98,"latitude":41.01},{"id":5,"name":"果阿","x":8110.0,"y":3055.0,"longitude":73.82,"latitude":15.49},{"id":6,"name":"马六甲","x":9030.0,"y":2620.0,"longitude":102.25,"latitude":2.19},{"id":7,"name":"杭州","x":9647.5,"y":3535.0,"longitude":121.0,"latitude":30.2},{"id":8,"name":"马尼拉","x":9607.5,"y":3015.0,"longitude":120.98,"latitude":14.6},{"id":9,"name":"巴达维亚","x":9177.5,"y":2375.0,"longitude":106.85,"latitude":-6.12},{"id":10,"name":"巨港","x":9112.5,"y":2502.5,"longitude":104.76,"latitude":-2.99},{"id":11,"name":"泗水","x":9365.0,"y":2345.0,"longitude":112.75,"latitude":-7.25},{"id":12,"name":"文莱","x":9432.5,"y":2727.5,"longitude":115.0,"latitude":4.9},{"id":13,"name":"望加锡","x":9572.5,"y":2402.5,"longitude":119.41,"latitude":-5.14},{"id":14,"name":"万鸦老","x":9747.5,"y":2615.0,"longitude":124.84,"latitude":1.49},{"id":15,"name":"德尔纳特","x":9827.5,"y":2595.0,"longitude":127.38,"latitude":0.79},{"id":16,"name":"安汶","x":9867.5,"y":2432.5,"longitude":128.18,"latitude":-3.7},{"id":17,"name":"嘉定","x":9185.0,"y":2880.0,"longitude":106.75,"latitude":10.7},{"id":18,"name":"大城","x":8977.5,"y":2980.0,"longitude":100.58,"latitude":14.35}]}
+{
+  "version": 1,
+  "worldId": "world_v1",
+  "unitsPerDegree": 32,
+  "chunkCells": 64,
+  "columns": 72,
+  "rows": 32,
+  "source": "Natural Earth 1:50m land, public domain; stylized relief; coarse coastal berths",
+  "oceanBits": "AwAAAAAAAACADwAAHgAAAACA/38M/AAAAACA//8fMP8fDgDM//8PAP//8/+H//8Pxv//8f+H/P8P/v+H+f8M/P8P/v+X/38I/v8H/H/8/wMY//8H+D/4/wMw/5kf8D/A/wPQAJgf4B8A/gMAAPwP4BMA/gMAGP4HwBCA+wAACP4HwBwAeQBAyP8BwA8AOwAAx/8B8AGAIwAA5/8D+AAAAwCA/38APgAAAwDMxx8APgAAAMD8xw8A/wAAAID8/wcAfwAAAAD+/wcAPwAAAAD+/wOAHwAAAAD+/wMAHAEAAAD4/AEA/AEAAAAwwAAA/AEAAAAAAAAA8AEAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAADgAAAAA/wMAABwYAADw",
+  "ports": [
+    {
+      "id": 0,
+      "name": "里斯本",
+      "x": 5450.0,
+      "y": 3780.0,
+      "longitude": -9.14,
+      "latitude": 38.72
+    },
+    {
+      "id": 1,
+      "name": "塞维利亚",
+      "x": 5557.5,
+      "y": 3690.0,
+      "longitude": -6.3,
+      "latitude": 36.6
+    },
+    {
+      "id": 2,
+      "name": "威尼斯",
+      "x": 6225.0,
+      "y": 3947.5,
+      "longitude": 12.33,
+      "latitude": 45.44
+    },
+    {
+      "id": 3,
+      "name": "亚历山大",
+      "x": 6712.5,
+      "y": 3560.0,
+      "longitude": 29.92,
+      "latitude": 31.2
+    },
+    {
+      "id": 4,
+      "name": "伊斯坦布尔",
+      "x": 6672.5,
+      "y": 3855.0,
+      "longitude": 28.98,
+      "latitude": 41.01
+    },
+    {
+      "id": 5,
+      "name": "果阿",
+      "x": 7997.5,
+      "y": 2900.0,
+      "longitude": 73.82,
+      "latitude": 15.49
+    },
+    {
+      "id": 6,
+      "name": "马六甲",
+      "x": 9072.5,
+      "y": 2752.5,
+      "longitude": 102.25,
+      "latitude": 2.19
+    },
+    {
+      "id": 7,
+      "name": "杭州",
+      "x": 9655.0,
+      "y": 3467.5,
+      "longitude": 121.0,
+      "latitude": 30.2
+    },
+    {
+      "id": 8,
+      "name": "马尼拉",
+      "x": 9622.5,
+      "y": 3025.0,
+      "longitude": 120.98,
+      "latitude": 14.6
+    },
+    {
+      "id": 9,
+      "name": "巴达维亚",
+      "x": 9175.0,
+      "y": 2372.5,
+      "longitude": 106.85,
+      "latitude": -6.12
+    },
+    {
+      "id": 10,
+      "name": "巨港",
+      "x": 9157.5,
+      "y": 2422.5,
+      "longitude": 104.76,
+      "latitude": -2.99
+    },
+    {
+      "id": 11,
+      "name": "泗水",
+      "x": 9365.0,
+      "y": 2340.0,
+      "longitude": 112.75,
+      "latitude": -7.25
+    },
+    {
+      "id": 12,
+      "name": "文莱",
+      "x": 9410.0,
+      "y": 2747.5,
+      "longitude": 115.0,
+      "latitude": 4.9
+    },
+    {
+      "id": 13,
+      "name": "望加锡",
+      "x": 9582.5,
+      "y": 2377.5,
+      "longitude": 119.41,
+      "latitude": -5.14
+    },
+    {
+      "id": 14,
+      "name": "万鸦老",
+      "x": 9750.0,
+      "y": 2610.0,
+      "longitude": 124.84,
+      "latitude": 1.49
+    },
+    {
+      "id": 15,
+      "name": "德尔纳特",
+      "x": 9832.5,
+      "y": 2575.0,
+      "longitude": 127.38,
+      "latitude": 0.79
+    },
+    {
+      "id": 16,
+      "name": "安汶",
+      "x": 9847.5,
+      "y": 2450.0,
+      "longitude": 128.18,
+      "latitude": -3.7
+    },
+    {
+      "id": 17,
+      "name": "嘉定",
+      "x": 9212.5,
+      "y": 2847.5,
+      "longitude": 106.75,
+      "latitude": 10.7
+    },
+    {
+      "id": 18,
+      "name": "大城",
+      "x": 8985.0,
+      "y": 2980.0,
+      "longitude": 100.58,
+      "latitude": 14.35
+    },
+    {
+      "id": 19,
+      "name": "伦敦",
+      "x": 5825.0,
+      "y": 4195.0,
+      "longitude": 0.6,
+      "latitude": 51.5
+    },
+    {
+      "id": 20,
+      "name": "布里斯托尔",
+      "x": 5700.0,
+      "y": 4177.5,
+      "longitude": -2.7,
+      "latitude": 51.5
+    },
+    {
+      "id": 21,
+      "name": "都柏林",
+      "x": 5600.0,
+      "y": 4267.5,
+      "longitude": -6.2,
+      "latitude": 53.3
+    },
+    {
+      "id": 22,
+      "name": "爱丁堡",
+      "x": 5680.0,
+      "y": 4357.5,
+      "longitude": -3.2,
+      "latitude": 56.0
+    },
+    {
+      "id": 23,
+      "name": "阿姆斯特丹",
+      "x": 5900.0,
+      "y": 4240.0,
+      "longitude": 4.5,
+      "latitude": 52.5
+    },
+    {
+      "id": 24,
+      "name": "鹿特丹",
+      "x": 5880.0,
+      "y": 4220.0,
+      "longitude": 4.1,
+      "latitude": 52.0
+    },
+    {
+      "id": 25,
+      "name": "安特卫普",
+      "x": 5880.0,
+      "y": 4220.0,
+      "longitude": 4.2,
+      "latitude": 51.4
+    },
+    {
+      "id": 26,
+      "name": "布鲁日",
+      "x": 5857.5,
+      "y": 4205.0,
+      "longitude": 3.2,
+      "latitude": 51.3
+    },
+    {
+      "id": 27,
+      "name": "汉堡",
+      "x": 6037.5,
+      "y": 4287.5,
+      "longitude": 8.7,
+      "latitude": 53.9
+    },
+    {
+      "id": 28,
+      "name": "不来梅",
+      "x": 6022.5,
+      "y": 4297.5,
+      "longitude": 8.5,
+      "latitude": 53.6
+    },
+    {
+      "id": 29,
+      "name": "吕贝克",
+      "x": 6097.5,
+      "y": 4302.5,
+      "longitude": 10.9,
+      "latitude": 54.0
+    },
+    {
+      "id": 30,
+      "name": "哥本哈根",
+      "x": 6165.0,
+      "y": 4345.0,
+      "longitude": 12.6,
+      "latitude": 55.7
+    },
+    {
+      "id": 31,
+      "name": "奥斯陆",
+      "x": 6110.0,
+      "y": 4447.5,
+      "longitude": 10.7,
+      "latitude": 59.9
+    },
+    {
+      "id": 32,
+      "name": "卑尔根",
+      "x": 5937.5,
+      "y": 4632.5,
+      "longitude": 5.3,
+      "latitude": 60.4
+    },
+    {
+      "id": 33,
+      "name": "斯德哥尔摩",
+      "x": 6360.0,
+      "y": 4457.5,
+      "longitude": 18.7,
+      "latitude": 59.3
+    },
+    {
+      "id": 34,
+      "name": "里加",
+      "x": 6535.0,
+      "y": 4392.5,
+      "longitude": 24.0,
+      "latitude": 57.1
+    },
+    {
+      "id": 35,
+      "name": "但泽",
+      "x": 6325.0,
+      "y": 4315.0,
+      "longitude": 18.7,
+      "latitude": 54.4
+    },
+    {
+      "id": 36,
+      "name": "维斯比",
+      "x": 6342.5,
+      "y": 4407.5,
+      "longitude": 18.3,
+      "latitude": 57.6
+    },
+    {
+      "id": 37,
+      "name": "哥德堡",
+      "x": 6130.0,
+      "y": 4407.5,
+      "longitude": 11.8,
+      "latitude": 57.7
+    },
+    {
+      "id": 38,
+      "name": "圣彼得堡",
+      "x": 6685.0,
+      "y": 4480.0,
+      "longitude": 29.5,
+      "latitude": 60.0
+    },
+    {
+      "id": 39,
+      "name": "波尔图",
+      "x": 5462.5,
+      "y": 3872.5,
+      "longitude": -8.7,
+      "latitude": 41.1
+    },
+    {
+      "id": 40,
+      "name": "加的斯",
+      "x": 5535.0,
+      "y": 3690.0,
+      "longitude": -6.3,
+      "latitude": 36.5
+    },
+    {
+      "id": 41,
+      "name": "马拉加",
+      "x": 5612.5,
+      "y": 3697.5,
+      "longitude": -4.4,
+      "latitude": 36.7
+    },
+    {
+      "id": 42,
+      "name": "瓦伦西亚",
+      "x": 5767.5,
+      "y": 3807.5,
+      "longitude": -0.3,
+      "latitude": 39.4
+    },
+    {
+      "id": 43,
+      "name": "巴塞罗那",
+      "x": 5857.5,
+      "y": 3875.0,
+      "longitude": 2.2,
+      "latitude": 41.4
+    },
+    {
+      "id": 44,
+      "name": "比斯开",
+      "x": 5637.5,
+      "y": 3970.0,
+      "longitude": -3.8,
+      "latitude": 43.5
+    },
+    {
+      "id": 45,
+      "name": "波尔多",
+      "x": 5687.5,
+      "y": 4062.5,
+      "longitude": -1.1,
+      "latitude": 45.5
+    },
+    {
+      "id": 46,
+      "name": "南特",
+      "x": 5692.5,
+      "y": 4120.0,
+      "longitude": -2.2,
+      "latitude": 47.3
+    },
+    {
+      "id": 47,
+      "name": "拉罗谢尔",
+      "x": 5710.0,
+      "y": 4040.0,
+      "longitude": -1.2,
+      "latitude": 46.2
+    },
+    {
+      "id": 48,
+      "name": "毕尔巴鄂",
+      "x": 5667.5,
+      "y": 3955.0,
+      "longitude": -3.0,
+      "latitude": 43.4
+    },
+    {
+      "id": 49,
+      "name": "拉斯帕尔马斯",
+      "x": 5312.5,
+      "y": 3412.5,
+      "longitude": -15.4,
+      "latitude": 28.1
+    },
+    {
+      "id": 50,
+      "name": "马德拉",
+      "x": 5220.0,
+      "y": 3597.5,
+      "longitude": -16.9,
+      "latitude": 32.6
+    },
+    {
+      "id": 51,
+      "name": "马赛",
+      "x": 5925.0,
+      "y": 3882.5,
+      "longitude": 5.3,
+      "latitude": 43.3
+    },
+    {
+      "id": 52,
+      "name": "热那亚",
+      "x": 6067.5,
+      "y": 3917.5,
+      "longitude": 8.9,
+      "latitude": 44.4
+    },
+    {
+      "id": 53,
+      "name": "比萨",
+      "x": 6082.5,
+      "y": 3907.5,
+      "longitude": 10.3,
+      "latitude": 43.6
+    },
+    {
+      "id": 54,
+      "name": "那不勒斯",
+      "x": 6235.0,
+      "y": 3910.0,
+      "longitude": 14.3,
+      "latitude": 40.8
+    },
+    {
+      "id": 55,
+      "name": "锡拉库萨",
+      "x": 6252.5,
+      "y": 3747.5,
+      "longitude": 15.3,
+      "latitude": 37.1
+    },
+    {
+      "id": 56,
+      "name": "巴勒莫",
+      "x": 6192.5,
+      "y": 3782.5,
+      "longitude": 13.4,
+      "latitude": 38.1
+    },
+    {
+      "id": 57,
+      "name": "佛罗伦萨",
+      "x": 6107.5,
+      "y": 3890.0,
+      "longitude": 10.2,
+      "latitude": 43.5
+    },
+    {
+      "id": 58,
+      "name": "雅典",
+      "x": 6467.5,
+      "y": 3735.0,
+      "longitude": 23.6,
+      "latitude": 37.9
+    },
+    {
+      "id": 59,
+      "name": "坎迪亚",
+      "x": 6572.5,
+      "y": 3692.5,
+      "longitude": 25.1,
+      "latitude": 35.3
+    },
+    {
+      "id": 60,
+      "name": "塞浦路斯",
+      "x": 6827.5,
+      "y": 3665.0,
+      "longitude": 33.6,
+      "latitude": 34.9
+    },
+    {
+      "id": 61,
+      "name": "杜布罗夫尼克",
+      "x": 6330.0,
+      "y": 3890.0,
+      "longitude": 18.1,
+      "latitude": 42.7
+    },
+    {
+      "id": 62,
+      "name": "萨洛尼卡",
+      "x": 6412.5,
+      "y": 3810.0,
+      "longitude": 22.9,
+      "latitude": 40.6
+    },
+    {
+      "id": 63,
+      "name": "贝鲁特",
+      "x": 6892.5,
+      "y": 3647.5,
+      "longitude": 35.5,
+      "latitude": 33.9
+    },
+    {
+      "id": 64,
+      "name": "开罗",
+      "x": 6770.0,
+      "y": 3570.0,
+      "longitude": 31.8,
+      "latitude": 31.5
+    },
+    {
+      "id": 65,
+      "name": "雅法",
+      "x": 6875.0,
+      "y": 3610.0,
+      "longitude": 34.7,
+      "latitude": 32.0
+    },
+    {
+      "id": 66,
+      "name": "的黎波里",
+      "x": 6180.0,
+      "y": 3617.5,
+      "longitude": 13.2,
+      "latitude": 32.9
+    },
+    {
+      "id": 67,
+      "name": "突尼斯",
+      "x": 6092.5,
+      "y": 3742.5,
+      "longitude": 10.3,
+      "latitude": 36.8
+    },
+    {
+      "id": 68,
+      "name": "阿尔及尔",
+      "x": 5857.5,
+      "y": 3740.0,
+      "longitude": 3.1,
+      "latitude": 36.8
+    },
+    {
+      "id": 69,
+      "name": "休达",
+      "x": 5605.0,
+      "y": 3692.5,
+      "longitude": -5.3,
+      "latitude": 35.9
+    },
+    {
+      "id": 70,
+      "name": "阿尔金",
+      "x": 5235.0,
+      "y": 3200.0,
+      "longitude": -16.4,
+      "latitude": 20.6
+    },
+    {
+      "id": 71,
+      "name": "佛得角",
+      "x": 5075.0,
+      "y": 3027.5,
+      "longitude": -23.5,
+      "latitude": 14.9
+    },
+    {
+      "id": 72,
+      "name": "比绍",
+      "x": 5257.5,
+      "y": 2932.5,
+      "longitude": -15.6,
+      "latitude": 11.9
+    },
+    {
+      "id": 73,
+      "name": "阿比让",
+      "x": 5657.5,
+      "y": 2702.5,
+      "longitude": -4.0,
+      "latitude": 5.2
+    },
+    {
+      "id": 74,
+      "name": "圣乔治",
+      "x": 5750.0,
+      "y": 2715.0,
+      "longitude": -0.2,
+      "latitude": 5.5
+    },
+    {
+      "id": 75,
+      "name": "贝宁",
+      "x": 5840.0,
+      "y": 2635.0,
+      "longitude": 5.2,
+      "latitude": 5.5
+    },
+    {
+      "id": 76,
+      "name": "圣多美",
+      "x": 5842.5,
+      "y": 2597.5,
+      "longitude": 6.7,
+      "latitude": 0.3
+    },
+    {
+      "id": 77,
+      "name": "罗安达",
+      "x": 5945.0,
+      "y": 2232.5,
+      "longitude": 13.2,
+      "latitude": -8.8
+    },
+    {
+      "id": 78,
+      "name": "本格拉",
+      "x": 5947.5,
+      "y": 2195.0,
+      "longitude": 13.4,
+      "latitude": -12.6
+    },
+    {
+      "id": 79,
+      "name": "弗里敦",
+      "x": 5330.0,
+      "y": 2832.5,
+      "longitude": -13.2,
+      "latitude": 8.5
+    },
+    {
+      "id": 80,
+      "name": "杜阿拉",
+      "x": 5812.5,
+      "y": 2647.5,
+      "longitude": 9.5,
+      "latitude": 4.0
+    },
+    {
+      "id": 81,
+      "name": "开普敦",
+      "x": 6325.0,
+      "y": 1510.0,
+      "longitude": 18.4,
+      "latitude": -33.9
+    },
+    {
+      "id": 82,
+      "name": "索法拉",
+      "x": 6900.0,
+      "y": 1902.5,
+      "longitude": 34.7,
+      "latitude": -20.2
+    },
+    {
+      "id": 83,
+      "name": "莫桑比克",
+      "x": 7065.0,
+      "y": 2080.0,
+      "longitude": 40.7,
+      "latitude": -15.0
+    },
+    {
+      "id": 84,
+      "name": "蒙巴萨",
+      "x": 7015.0,
+      "y": 2400.0,
+      "longitude": 39.7,
+      "latitude": -4.0
+    },
+    {
+      "id": 85,
+      "name": "马林迪",
+      "x": 7042.5,
+      "y": 2450.0,
+      "longitude": 40.1,
+      "latitude": -3.2
+    },
+    {
+      "id": 86,
+      "name": "摩加迪沙",
+      "x": 7230.0,
+      "y": 2585.0,
+      "longitude": 45.3,
+      "latitude": 2.0
+    },
+    {
+      "id": 87,
+      "name": "桑给巴尔",
+      "x": 7015.0,
+      "y": 2352.5,
+      "longitude": 39.2,
+      "latitude": -6.2
+    },
+    {
+      "id": 88,
+      "name": "基尔瓦",
+      "x": 7025.0,
+      "y": 2272.5,
+      "longitude": 39.5,
+      "latitude": -9.0
+    },
+    {
+      "id": 89,
+      "name": "马达加斯加",
+      "x": 7340.0,
+      "y": 1890.0,
+      "longitude": 49.4,
+      "latitude": -18.2
+    },
+    {
+      "id": 90,
+      "name": "纳塔尔",
+      "x": 6802.5,
+      "y": 1652.5,
+      "longitude": 31.0,
+      "latitude": -29.9
+    },
+    {
+      "id": 91,
+      "name": "亚丁",
+      "x": 7100.0,
+      "y": 3005.0,
+      "longitude": 45.0,
+      "latitude": 12.8
+    },
+    {
+      "id": 92,
+      "name": "马斯喀特",
+      "x": 7610.0,
+      "y": 3187.5,
+      "longitude": 58.6,
+      "latitude": 23.6
+    },
+    {
+      "id": 93,
+      "name": "霍尔木兹",
+      "x": 7400.0,
+      "y": 3427.5,
+      "longitude": 56.5,
+      "latitude": 27.1
+    },
+    {
+      "id": 94,
+      "name": "巴士拉",
+      "x": 7315.0,
+      "y": 3512.5,
+      "longitude": 48.5,
+      "latitude": 29.9
+    },
+    {
+      "id": 95,
+      "name": "吉达",
+      "x": 6995.0,
+      "y": 3232.5,
+      "longitude": 39.1,
+      "latitude": 21.5
+    },
+    {
+      "id": 96,
+      "name": "苏伊士",
+      "x": 6807.5,
+      "y": 3490.0,
+      "longitude": 32.6,
+      "latitude": 29.9
+    },
+    {
+      "id": 97,
+      "name": "马萨瓦",
+      "x": 7025.0,
+      "y": 3060.0,
+      "longitude": 39.5,
+      "latitude": 15.6
+    },
+    {
+      "id": 98,
+      "name": "索科特拉",
+      "x": 7465.0,
+      "y": 3032.5,
+      "longitude": 54.0,
+      "latitude": 12.6
+    },
+    {
+      "id": 99,
+      "name": "卡利卡特",
+      "x": 8002.5,
+      "y": 2870.0,
+      "longitude": 75.8,
+      "latitude": 11.3
+    },
+    {
+      "id": 100,
+      "name": "科钦",
+      "x": 8012.5,
+      "y": 2827.5,
+      "longitude": 76.2,
+      "latitude": 10.0
+    },
+    {
+      "id": 101,
+      "name": "锡兰",
+      "x": 8367.5,
+      "y": 2732.5,
+      "longitude": 79.8,
+      "latitude": 6.9
+    },
+    {
+      "id": 102,
+      "name": "第乌",
+      "x": 7880.0,
+      "y": 3060.0,
+      "longitude": 71.0,
+      "latitude": 20.7
+    },
+    {
+      "id": 103,
+      "name": "坎贝",
+      "x": 7927.5,
+      "y": 3025.0,
+      "longitude": 72.5,
+      "latitude": 22.3
+    },
+    {
+      "id": 104,
+      "name": "孟买",
+      "x": 7900.0,
+      "y": 3012.5,
+      "longitude": 72.8,
+      "latitude": 18.9
+    },
+    {
+      "id": 105,
+      "name": "亚齐",
+      "x": 8815.0,
+      "y": 2742.5,
+      "longitude": 95.3,
+      "latitude": 5.6
+    },
+    {
+      "id": 106,
+      "name": "班达",
+      "x": 9917.5,
+      "y": 2415.0,
+      "longitude": 129.9,
+      "latitude": -4.5
+    },
+    {
+      "id": 107,
+      "name": "帝力",
+      "x": 9782.5,
+      "y": 2292.5,
+      "longitude": 125.6,
+      "latitude": -8.5
+    },
+    {
+      "id": 108,
+      "name": "巴厘岛",
+      "x": 9437.5,
+      "y": 2277.5,
+      "longitude": 115.2,
+      "latitude": -8.7
+    },
+    {
+      "id": 109,
+      "name": "占碑",
+      "x": 9087.5,
+      "y": 2532.5,
+      "longitude": 104.0,
+      "latitude": -1.0
+    },
+    {
+      "id": 110,
+      "name": "澳门",
+      "x": 9397.5,
+      "y": 3270.0,
+      "longitude": 113.6,
+      "latitude": 22.2
+    },
+    {
+      "id": 111,
+      "name": "泉州",
+      "x": 9565.0,
+      "y": 3352.5,
+      "longitude": 118.7,
+      "latitude": 24.9
+    },
+    {
+      "id": 112,
+      "name": "宁波",
+      "x": 9675.0,
+      "y": 3510.0,
+      "longitude": 121.9,
+      "latitude": 29.9
+    },
+    {
+      "id": 113,
+      "name": "福州",
+      "x": 9595.0,
+      "y": 3385.0,
+      "longitude": 119.7,
+      "latitude": 26.0
+    },
+    {
+      "id": 114,
+      "name": "广州",
+      "x": 9432.5,
+      "y": 3272.5,
+      "longitude": 113.6,
+      "latitude": 22.8
+    },
+    {
+      "id": 115,
+      "name": "安平",
+      "x": 9592.5,
+      "y": 3287.5,
+      "longitude": 120.2,
+      "latitude": 23.0
+    },
+    {
+      "id": 116,
+      "name": "淡水",
+      "x": 9632.5,
+      "y": 3377.5,
+      "longitude": 121.4,
+      "latitude": 25.2
+    },
+    {
+      "id": 117,
+      "name": "基隆",
+      "x": 9677.5,
+      "y": 3342.5,
+      "longitude": 121.7,
+      "latitude": 25.1
+    },
+    {
+      "id": 118,
+      "name": "长崎",
+      "x": 9920.0,
+      "y": 3637.5,
+      "longitude": 129.9,
+      "latitude": 32.7
+    },
+    {
+      "id": 119,
+      "name": "大阪",
+      "x": 10092.5,
+      "y": 3700.0,
+      "longitude": 135.4,
+      "latitude": 34.7
+    },
+    {
+      "id": 120,
+      "name": "堺",
+      "x": 10077.5,
+      "y": 3650.0,
+      "longitude": 135.4,
+      "latitude": 34.6
+    },
+    {
+      "id": 121,
+      "name": "江户",
+      "x": 10257.5,
+      "y": 3692.5,
+      "longitude": 139.8,
+      "latitude": 35.6
+    },
+    {
+      "id": 122,
+      "name": "那霸",
+      "x": 9852.5,
+      "y": 3395.0,
+      "longitude": 127.7,
+      "latitude": 26.2
+    },
+    {
+      "id": 123,
+      "name": "汉城",
+      "x": 9807.5,
+      "y": 3757.5,
+      "longitude": 126.6,
+      "latitude": 37.5
+    },
+    {
+      "id": 124,
+      "name": "釜山",
+      "x": 9890.0,
+      "y": 3677.5,
+      "longitude": 129.1,
+      "latitude": 35.1
+    },
+    {
+      "id": 125,
+      "name": "沂州",
+      "x": 9740.0,
+      "y": 3830.0,
+      "longitude": 124.4,
+      "latitude": 39.8
+    },
+    {
+      "id": 126,
+      "name": "安南",
+      "x": 9227.5,
+      "y": 3075.0,
+      "longitude": 108.2,
+      "latitude": 16.1
+    },
+    {
+      "id": 127,
+      "name": "河内",
+      "x": 9207.5,
+      "y": 3172.5,
+      "longitude": 106.7,
+      "latitude": 20.8
+    },
+    {
+      "id": 128,
+      "name": "哈瓦那",
+      "x": 3122.5,
+      "y": 3307.5,
+      "longitude": -82.4,
+      "latitude": 23.1
+    },
+    {
+      "id": 129,
+      "name": "圣地亚哥",
+      "x": 3330.0,
+      "y": 3192.5,
+      "longitude": -75.9,
+      "latitude": 20.0
+    },
+    {
+      "id": 130,
+      "name": "圣多明各",
+      "x": 3522.5,
+      "y": 3142.5,
+      "longitude": -69.9,
+      "latitude": 18.5
+    },
+    {
+      "id": 131,
+      "name": "牙买加",
+      "x": 3310.0,
+      "y": 3145.0,
+      "longitude": -76.8,
+      "latitude": 18.0
+    },
+    {
+      "id": 132,
+      "name": "韦拉克鲁斯",
+      "x": 2730.0,
+      "y": 3217.5,
+      "longitude": -96.1,
+      "latitude": 19.2
+    },
+    {
+      "id": 133,
+      "name": "梅里达",
+      "x": 2882.5,
+      "y": 3277.5,
+      "longitude": -89.7,
+      "latitude": 21.3
+    },
+    {
+      "id": 134,
+      "name": "特鲁希略",
+      "x": 3007.5,
+      "y": 3077.5,
+      "longitude": -86.0,
+      "latitude": 15.9
+    },
+    {
+      "id": 135,
+      "name": "巴拿马",
+      "x": 3235.0,
+      "y": 2865.0,
+      "longitude": -79.5,
+      "latitude": 9.0
+    },
+    {
+      "id": 136,
+      "name": "波托贝洛",
+      "x": 3215.0,
+      "y": 2890.0,
+      "longitude": -79.7,
+      "latitude": 9.6
+    },
+    {
+      "id": 137,
+      "name": "卡塔赫纳",
+      "x": 3307.5,
+      "y": 2915.0,
+      "longitude": -75.5,
+      "latitude": 10.4
+    },
+    {
+      "id": 138,
+      "name": "加拉加斯",
+      "x": 3615.0,
+      "y": 2902.5,
+      "longitude": -67.0,
+      "latitude": 10.6
+    },
+    {
+      "id": 139,
+      "name": "马拉开波",
+      "x": 3472.5,
+      "y": 2927.5,
+      "longitude": -71.6,
+      "latitude": 10.7
+    },
+    {
+      "id": 140,
+      "name": "玛格丽塔",
+      "x": 3717.5,
+      "y": 2920.0,
+      "longitude": -63.9,
+      "latitude": 11.0
+    },
+    {
+      "id": 141,
+      "name": "危地马拉",
+      "x": 2855.0,
+      "y": 2995.0,
+      "longitude": -90.8,
+      "latitude": 13.9
+    },
+    {
+      "id": 142,
+      "name": "伯南布哥",
+      "x": 4650.0,
+      "y": 2297.5,
+      "longitude": -34.9,
+      "latitude": -8.1
+    },
+    {
+      "id": 143,
+      "name": "巴伊亚",
+      "x": 4527.5,
+      "y": 2137.5,
+      "longitude": -38.5,
+      "latitude": -13.0
+    },
+    {
+      "id": 144,
+      "name": "里约热内卢",
+      "x": 4380.0,
+      "y": 1817.5,
+      "longitude": -43.2,
+      "latitude": -22.9
+    },
+    {
+      "id": 145,
+      "name": "卡宴",
+      "x": 4090.0,
+      "y": 2722.5,
+      "longitude": -52.3,
+      "latitude": 4.9
+    },
+    {
+      "id": 146,
+      "name": "布宜诺斯艾利斯",
+      "x": 3912.5,
+      "y": 1450.0,
+      "longitude": -58.4,
+      "latitude": -34.6
+    },
+    {
+      "id": 147,
+      "name": "蒙得维的亚",
+      "x": 3967.5,
+      "y": 1437.5,
+      "longitude": -56.2,
+      "latitude": -34.9
+    },
+    {
+      "id": 148,
+      "name": "卡亚俄",
+      "x": 3282.5,
+      "y": 2175.0,
+      "longitude": -77.2,
+      "latitude": -12.0
+    },
+    {
+      "id": 149,
+      "name": "瓦尔帕莱索",
+      "x": 3462.5,
+      "y": 1507.5,
+      "longitude": -71.6,
+      "latitude": -33.0
+    },
+    {
+      "id": 150,
+      "name": "利马",
+      "x": 3300.0,
+      "y": 2150.0,
+      "longitude": -77.1,
+      "latitude": -12.1
+    },
+    {
+      "id": 151,
+      "name": "马拉尼昂",
+      "x": 4345.0,
+      "y": 2487.5,
+      "longitude": -44.3,
+      "latitude": -2.5
+    },
+    {
+      "id": 152,
+      "name": "波士顿",
+      "x": 3500.0,
+      "y": 3915.0,
+      "longitude": -71.0,
+      "latitude": 42.4
+    },
+    {
+      "id": 153,
+      "name": "纽约",
+      "x": 3400.0,
+      "y": 3850.0,
+      "longitude": -74.0,
+      "latitude": 40.7
+    },
+    {
+      "id": 154,
+      "name": "魁北克",
+      "x": 3520.0,
+      "y": 3952.5,
+      "longitude": -71.2,
+      "latitude": 46.8
+    },
+    {
+      "id": 155,
+      "name": "圣弗朗西斯科",
+      "x": 1830.0,
+      "y": 3765.0,
+      "longitude": -122.4,
+      "latitude": 37.8
+    },
+    {
+      "id": 156,
+      "name": "阿卡普尔科",
+      "x": 2560.0,
+      "y": 3092.5,
+      "longitude": -99.9,
+      "latitude": 16.8
+    },
+    {
+      "id": 157,
+      "name": "悉尼",
+      "x": 10607.5,
+      "y": 1475.0,
+      "longitude": 151.2,
+      "latitude": -33.9
+    },
+    {
+      "id": 158,
+      "name": "霍巴特",
+      "x": 10482.5,
+      "y": 1170.0,
+      "longitude": 147.3,
+      "latitude": -42.9
+    },
+    {
+      "id": 159,
+      "name": "奥克兰",
+      "x": 11360.0,
+      "y": 1387.5,
+      "longitude": 174.8,
+      "latitude": -36.8
+    },
+    {
+      "id": 160,
+      "name": "苏瓦",
+      "x": 11475.0,
+      "y": 1972.5,
+      "longitude": 178.4,
+      "latitude": -18.1
+    },
+    {
+      "id": 161,
+      "name": "关岛",
+      "x": 10385.0,
+      "y": 2995.0,
+      "longitude": 144.8,
+      "latitude": 13.5
+    },
+    {
+      "id": 162,
+      "name": "塔希提",
+      "x": 970.0,
+      "y": 2005.0,
+      "longitude": -149.6,
+      "latitude": -17.5
+    }
+  ]
+}

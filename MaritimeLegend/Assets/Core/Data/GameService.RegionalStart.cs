@@ -7,10 +7,19 @@ namespace MaritimeLegend.Domain {
    while(S.cities.Count<C.ports.Length){
     var p=C.ports[S.cities.Count];
     var city=new CityState{id=p.id,warehouse=StateFactory.Warehouse(C),factories=new int[C.industries.Length]};
+    // Migration must not consume the saved gameplay random sequence.
+    uint seed=S.seed^((uint)p.id+1)*2654435761u;
     foreach(var product in C.products){
      var entry=new MarketEntry{product=product.id,qualityStock=new int[C.market.qualityFactors.Length]};
-     if(product.category=="R"&&p.raw.Contains(product.id))entry.ChangeStock(C.initial.creation.starterMaterialQuality,C.market.initialRawLevel5Stock);
-     city.market.Add(entry);
+     if(product.category=="R"&&p.raw.Contains(product.id)){
+      int level5=C.market.initialRawLevel5Stock;
+      int min=(int)Math.Ceiling(level5*C.market.initialRawLevel4MinPercent/100.0);
+      int max=(int)Math.Floor(level5*C.market.initialRawLevel4MaxPercent/100.0);
+      int level4=min+Math.Min(max-min,(int)(QualityRoller.Random(ref seed)*(max-min+1)));
+      entry.ChangeStock(C.initial.creation.starterMaterialQuality,level5);
+      entry.ChangeStock(C.balance.economy.initialSecondaryQuality,level4);
+     }
+     ApplyDesignInitial(C,p,entry);city.market.Add(entry);
     }
     S.cities.Add(city);
    }
